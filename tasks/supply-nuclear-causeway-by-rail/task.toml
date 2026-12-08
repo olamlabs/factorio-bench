@@ -1,0 +1,26 @@
+schema_version = "1.4"
+
+[task]
+name = "olamlabs/supply-nuclear-causeway-by-rail"
+description = "Run an isolated Factorio steam grid and laser perimeter on finite uranium freight over a single rail crossing."
+keywords = ["factorio", "computer-use", "desktop", "single-player"]
+
+[metadata]
+author_name = "Olam Labs"
+difficulty = "hard"
+category = "games"
+tags = ["factorio", "computer-use", "single-player", "rail", "nuclear-power"]
+
+[agent]
+timeout_sec = 21600
+user = "agent"
+
+[verifier]
+timeout_sec = 1800
+user = "root"
+
+[environment]
+build_timeout_sec = 3600
+cpus = 8
+memory_mb = 8192
+storage_mb = 20480

@@ -1,0 +1,382 @@
+{
+  "benchmark": "FactorioBench",
+  "schema_version": "1.4",
+  "factorio_version": "2.0.77",
+  "protocol": {
+    "default_attempts": 2,
+    "agent_timeout_sec": 21600,
+    "default_verifier_timeout_sec": 1800
+  },
+  "task_count": 41,
+  "tasks": [
+    {
+      "slug": "add-circuit-line-to-live-factory",
+      "category": "Self-Sustaining Loops & Factory Repair",
+      "path": "tasks/add-circuit-line-to-live-factory",
+      "cpus": 8,
+      "memory_mb": 8192,
+      "storage_mb": 20480,
+      "verifier_timeout_sec": 1800
+    },
+    {
+      "slug": "automate-multi-product-order-fulfillment",
+      "category": "Logic & Circuits",
+      "path": "tasks/automate-multi-product-order-fulfillment",
+      "cpus": 8,
+      "memory_mb": 8192,
+      "storage_mb": 20480,
+      "verifier_timeout_sec": 1800
+    },
+    {
+      "slug": "automate-solar-order-mall",
+      "category": "Logic & Circuits",
+      "path": "tasks/automate-solar-order-mall",
+      "cpus": 8,
+      "memory_mb": 8192,
+      "storage_mb": 20480,
+      "verifier_timeout_sec": 1800
+    },
+    {
+      "slug": "balance-oil-refinery-cracking",
+      "category": "Logic & Circuits",
+      "path": "tasks/balance-oil-refinery-cracking",
+      "cpus": 8,
+      "memory_mb": 8192,
+      "storage_mb": 20480,
+      "verifier_timeout_sec": 1800
+    },
+    {
+      "slug": "build-circuit-factory-from-fixed-kit",
+      "category": "Spatial & Belt Routing",
+      "path": "tasks/build-circuit-factory-from-fixed-kit",
+      "cpus": 8,
+      "memory_mb": 8192,
+      "storage_mb": 20480,
+      "verifier_timeout_sec": 1800
+    },
+    {
+      "slug": "build-compact-13-lane-balancer",
+      "category": "Spatial & Belt Routing",
+      "path": "tasks/build-compact-13-lane-balancer",
+      "cpus": 8,
+      "memory_mb": 8192,
+      "storage_mb": 20480,
+      "verifier_timeout_sec": 1800
+    },
+    {
+      "slug": "build-jam-free-sushi-belt-loop",
+      "category": "Spatial & Belt Routing",
+      "path": "tasks/build-jam-free-sushi-belt-loop",
+      "cpus": 8,
+      "memory_mb": 8192,
+      "storage_mb": 20480,
+      "verifier_timeout_sec": 1800
+    },
+    {
+      "slug": "build-profitable-market-factory",
+      "category": "Self-Sustaining Loops & Factory Repair",
+      "path": "tasks/build-profitable-market-factory",
+      "cpus": 8,
+      "memory_mb": 12288,
+      "storage_mb": 10240,
+      "verifier_timeout_sec": 1800
+    },
+    {
+      "slug": "build-uranium-enrichment-plant",
+      "category": "Self-Sustaining Loops & Factory Repair",
+      "path": "tasks/build-uranium-enrichment-plant",
+      "cpus": 8,
+      "memory_mb": 8192,
+      "storage_mb": 20480,
+      "verifier_timeout_sec": 1800
+    },
+    {
+      "slug": "chemical-rail-blackstart",
+      "category": "Base Defense & Siege",
+      "path": "tasks/chemical-rail-blackstart",
+      "cpus": 8,
+      "memory_mb": 16384,
+      "storage_mb": 20480,
+      "verifier_timeout_sec": 1800
+    },
+    {
+      "slug": "configure-interrupt-train-fleet",
+      "category": "Rail & Logistics",
+      "path": "tasks/configure-interrupt-train-fleet",
+      "cpus": 8,
+      "memory_mb": 8192,
+      "storage_mb": 20480,
+      "verifier_timeout_sec": 1800
+    },
+    {
+      "slug": "coupled-power-crisis-defense",
+      "category": "Base Defense & Siege",
+      "path": "tasks/coupled-power-crisis-defense",
+      "cpus": 8,
+      "memory_mb": 8192,
+      "storage_mb": 20480,
+      "verifier_timeout_sec": 1800
+    },
+    {
+      "slug": "cut-over-mines-with-one-train",
+      "category": "Rail & Logistics",
+      "path": "tasks/cut-over-mines-with-one-train",
+      "cpus": 8,
+      "memory_mb": 8192,
+      "storage_mb": 20480,
+      "verifier_timeout_sec": 1800
+    },
+    {
+      "slug": "display-rolling-stream-statistics",
+      "category": "Logic & Circuits",
+      "path": "tasks/display-rolling-stream-statistics",
+      "cpus": 8,
+      "memory_mb": 8192,
+      "storage_mb": 20480,
+      "verifier_timeout_sec": 1800
+    },
+    {
+      "slug": "expand-live-chemical-science-plant",
+      "category": "Self-Sustaining Loops & Factory Repair",
+      "path": "tasks/expand-live-chemical-science-plant",
+      "cpus": 8,
+      "memory_mb": 8192,
+      "storage_mb": 20480,
+      "verifier_timeout_sec": 1800
+    },
+    {
+      "slug": "finish-ore-transload-rail-yard",
+      "category": "Rail & Logistics",
+      "path": "tasks/finish-ore-transload-rail-yard",
+      "cpus": 8,
+      "memory_mb": 8192,
+      "storage_mb": 20480,
+      "verifier_timeout_sec": 1800
+    },
+    {
+      "slug": "island-smelter-siege",
+      "category": "Base Defense & Siege",
+      "path": "tasks/island-smelter-siege",
+      "cpus": 8,
+      "memory_mb": 16384,
+      "storage_mb": 20480,
+      "verifier_timeout_sec": 1800
+    },
+    {
+      "slug": "keep-rocket-silo-supplied-as-mines-dry",
+      "category": "Rail & Logistics",
+      "path": "tasks/keep-rocket-silo-supplied-as-mines-dry",
+      "cpus": 8,
+      "memory_mb": 16384,
+      "storage_mb": 20480,
+      "verifier_timeout_sec": 1800
+    },
+    {
+      "slug": "microgrid-mall-under-siege",
+      "category": "Base Defense & Siege",
+      "path": "tasks/microgrid-mall-under-siege",
+      "cpus": 8,
+      "memory_mb": 8192,
+      "storage_mb": 20480,
+      "verifier_timeout_sec": 1800
+    },
+    {
+      "slug": "multi-front-fortress-defense",
+      "category": "Base Defense & Siege",
+      "path": "tasks/multi-front-fortress-defense",
+      "cpus": 8,
+      "memory_mb": 8192,
+      "storage_mb": 20480,
+      "verifier_timeout_sec": 1800
+    },
+    {
+      "slug": "oil-field-fortress-defense",
+      "category": "Base Defense & Siege",
+      "path": "tasks/oil-field-fortress-defense",
+      "cpus": 8,
+      "memory_mb": 8192,
+      "storage_mb": 20480,
+      "verifier_timeout_sec": 1800
+    },
+    {
+      "slug": "pollution-rationed-smelting",
+      "category": "Base Defense & Siege",
+      "path": "tasks/pollution-rationed-smelting",
+      "cpus": 8,
+      "memory_mb": 8192,
+      "storage_mb": 20480,
+      "verifier_timeout_sec": 1800
+    },
+    {
+      "slug": "quarry-fortress-under-siege",
+      "category": "Base Defense & Siege",
+      "path": "tasks/quarry-fortress-under-siege",
+      "cpus": 8,
+      "memory_mb": 8192,
+      "storage_mb": 20480,
+      "verifier_timeout_sec": 1800
+    },
+    {
+      "slug": "ration-coal-for-backup-power",
+      "category": "Self-Sustaining Loops & Factory Repair",
+      "path": "tasks/ration-coal-for-backup-power",
+      "cpus": 8,
+      "memory_mb": 8192,
+      "storage_mb": 20480,
+      "verifier_timeout_sec": 1800
+    },
+    {
+      "slug": "regulate-nuclear-plant-load",
+      "category": "Logic & Circuits",
+      "path": "tasks/regulate-nuclear-plant-load",
+      "cpus": 8,
+      "memory_mb": 8192,
+      "storage_mb": 20480,
+      "verifier_timeout_sec": 1800
+    },
+    {
+      "slug": "repair-coupled-logistics-puzzles",
+      "category": "Spatial & Belt Routing",
+      "path": "tasks/repair-coupled-logistics-puzzles",
+      "cpus": 8,
+      "memory_mb": 8192,
+      "storage_mb": 20480,
+      "verifier_timeout_sec": 1800
+    },
+    {
+      "slug": "repair-miniature-factories",
+      "category": "Spatial & Belt Routing",
+      "path": "tasks/repair-miniature-factories",
+      "cpus": 8,
+      "memory_mb": 8192,
+      "storage_mb": 20480,
+      "verifier_timeout_sec": 1800
+    },
+    {
+      "slug": "repair-science-factory-through-blackouts",
+      "category": "Self-Sustaining Loops & Factory Repair",
+      "path": "tasks/repair-science-factory-through-blackouts",
+      "cpus": 8,
+      "memory_mb": 8192,
+      "storage_mb": 20480,
+      "verifier_timeout_sec": 1800
+    },
+    {
+      "slug": "restore-nuclear-grid-and-science",
+      "category": "Self-Sustaining Loops & Factory Repair",
+      "path": "tasks/restore-nuclear-grid-and-science",
+      "cpus": 8,
+      "memory_mb": 8192,
+      "storage_mb": 20480,
+      "verifier_timeout_sec": 1800
+    },
+    {
+      "slug": "rocket-launch-under-siege",
+      "category": "Base Defense & Siege",
+      "path": "tasks/rocket-launch-under-siege",
+      "cpus": 8,
+      "memory_mb": 8192,
+      "storage_mb": 20480,
+      "verifier_timeout_sec": 3600
+    },
+    {
+      "slug": "run-barrel-freight-crossdock",
+      "category": "Rail & Logistics",
+      "path": "tasks/run-barrel-freight-crossdock",
+      "cpus": 8,
+      "memory_mb": 8192,
+      "storage_mb": 20480,
+      "verifier_timeout_sec": 1800
+    },
+    {
+      "slug": "run-mixed-feed-solar-factory",
+      "category": "Self-Sustaining Loops & Factory Repair",
+      "path": "tasks/run-mixed-feed-solar-factory",
+      "cpus": 8,
+      "memory_mb": 16384,
+      "storage_mb": 20480,
+      "verifier_timeout_sec": 1800
+    },
+    {
+      "slug": "run-self-fueling-nuclear-reactor",
+      "category": "Self-Sustaining Loops & Factory Repair",
+      "path": "tasks/run-self-fueling-nuclear-reactor",
+      "cpus": 8,
+      "memory_mb": 8192,
+      "storage_mb": 20480,
+      "verifier_timeout_sec": 1800
+    },
+    {
+      "slug": "scarce-parts-rail-recovery",
+      "category": "Base Defense & Siege",
+      "path": "tasks/scarce-parts-rail-recovery",
+      "cpus": 8,
+      "memory_mb": 8192,
+      "storage_mb": 20480,
+      "verifier_timeout_sec": 1800
+    },
+    {
+      "slug": "supply-nuclear-causeway-by-rail",
+      "category": "Rail & Logistics",
+      "path": "tasks/supply-nuclear-causeway-by-rail",
+      "cpus": 8,
+      "memory_mb": 8192,
+      "storage_mb": 20480,
+      "verifier_timeout_sec": 1800
+    },
+    {
+      "slug": "sustain-refinery-under-fading-solar",
+      "category": "Self-Sustaining Loops & Factory Repair",
+      "path": "tasks/sustain-refinery-under-fading-solar",
+      "cpus": 8,
+      "memory_mb": 8192,
+      "storage_mb": 20480,
+      "verifier_timeout_sec": 1800
+    },
+    {
+      "slug": "time-smelter-inserters-for-full-batches",
+      "category": "Logic & Circuits",
+      "path": "tasks/time-smelter-inserters-for-full-batches",
+      "cpus": 8,
+      "memory_mb": 8192,
+      "storage_mb": 20480,
+      "verifier_timeout_sec": 1800
+    },
+    {
+      "slug": "unload-mixed-cargo-trains-without-stalls",
+      "category": "Spatial & Belt Routing",
+      "path": "tasks/unload-mixed-cargo-trains-without-stalls",
+      "cpus": 8,
+      "memory_mb": 8192,
+      "storage_mb": 20480,
+      "verifier_timeout_sec": 1800
+    },
+    {
+      "slug": "wave-defense",
+      "category": "Base Defense & Siege",
+      "path": "tasks/wave-defense",
+      "cpus": 8,
+      "memory_mb": 8192,
+      "storage_mb": 20480,
+      "verifier_timeout_sec": 1800
+    },
+    {
+      "slug": "weave-belts-through-narrow-strip",
+      "category": "Spatial & Belt Routing",
+      "path": "tasks/weave-belts-through-narrow-strip",
+      "cpus": 8,
+      "memory_mb": 8192,
+      "storage_mb": 20480,
+      "verifier_timeout_sec": 1800
+    },
+    {
+      "slug": "wire-fault-alarm-load-shedding",
+      "category": "Logic & Circuits",
+      "path": "tasks/wire-fault-alarm-load-shedding",
+      "cpus": 8,
+      "memory_mb": 12288,
+      "storage_mb": 10240,
+      "verifier_timeout_sec": 1800
+    }
+  ]
+}

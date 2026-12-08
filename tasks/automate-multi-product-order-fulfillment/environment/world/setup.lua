@@ -1,0 +1,1 @@
+remote.call("plant","demo")

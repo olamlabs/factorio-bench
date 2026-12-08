@@ -1,0 +1,16 @@
+You're playing Factorio 2.0 on this Linux desktop (`DISPLAY=:99`, 1280×720) as the normal engineer using default controls. You have full internet access, and `xdotool` and `scrot` are installed — feel free to read or download anything online to assist you (docs, recipes, controls, tools, packages), and write scripts, bots, or any other programs to help you play. Game interaction goes through the display, mouse, and keyboard, which you can drive manually or with your own programs as you wish. The map editor, blueprint library, and blueprint string import/export are disabled (normal in-world copy and paste works fine).
+
+The game automatically pauses while you think or run non-display commands, and advances while a command touches the display (plus a brief moment after) — so thinking and scripting time doesn't cost you in-game time, and a plain `sleep` won't advance the factory unless a display action is running. However, your session has a 6-hour total wall-clock time limit (you can check elapsed time with `ps -o etime= -p 1`). There is no user — once you end your turn, or if the session hits 6 hours before you end your turn, your session ends and your factory is graded automatically from what you left off, as described below.
+
+**Goal:** Build an automatic power controller on the control pad to keep the critical radar powered continuously, meet the noncritical radar service requirements, and minimize coal burned.
+
+The left red-wire terminal reports factory accumulator charge `A` as an integer percentage. The right red-wire terminal controls two switches: `S > 0` connects steam power to the main grid, and `L > 0` connects the noncritical radar bank. The control bench has an independent supply; keep it electrically separate from the factory.
+
+Build only decider, arithmetic, or constant combinators and lamps from your fixed inventory, with their centers inside the control pad (`x = -33` through `-15`, `y = -2` through `7`). Add at most 20 entities. Keep all supplied factory entities, settings, and copper wiring intact. Blueprint import and the blueprint library are disabled.
+
+You can inspect and test your circuit on the control pad during live play. When you finish, your submitted controller will run two shifts on its own. Each starts from the same submitted controller state and settles in sunlight with the accumulators held at 60% before the shift begins. The factory starts each shift with 32 coal in the chest and two in the burner inserter, and receives no later deliveries. Expect periods of full sun and two dark intervals of up to 80 seconds each. The noncritical load is normally two 300 kW radars and rises to three during demand spikes in the dark. In each shift, your controller must:
+
+- Keep the critical radar fully powered on every tick with zero blackouts.
+- Deliver at least 110 MJ of energy to the noncritical radar bank over the shift, and keep it connected and fully powered for at least 90% of normal full-sun ticks.
+- Generate at least 1 MJ from the steam engines, keep each switch to at most 12 transitions with successive edges at least 60 ticks apart, and recover to at least 80% accumulator charge by the end of the shift.
+- Burn at most 102 MJ of chemical energy from coal over the shift.

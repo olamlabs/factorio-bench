@@ -1,0 +1,8 @@
+{
+  "name": "breeder-grid",
+  "version": "1.0.0",
+  "title": "Breeder Enrichment Grid",
+  "author": "Olam Labs",
+  "factorio_version": "2.0",
+  "dependencies": ["base = 2.0.77"]
+}

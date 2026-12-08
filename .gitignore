@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+.venv/
+*.tar.xz
+*.tar.xz.part
+jobs/
+logs/
+trials/
+multi-agent/tasks/

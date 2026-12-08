@@ -1,0 +1,34 @@
+name: Validate FactorioBench
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Install Lua syntax checker and lupa
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends lua5.4
+          python3 -m pip install --no-cache-dir "lupa>=2.4,<3"
+      - name: Validate task manifests, Dockerfiles, scripts, and syntax
+        run: python3 scripts/validate.py
+      - name: Run scorer unit tests
+        run: python3 -B -m unittest discover -s scripts -p "test_*.py" -v
+      - name: Run task unit tests
+        run: |
+          set -euo pipefail
+          for t in tasks/*/; do
+            echo "=== Testing ${t} ==="
+            python3 -B -m unittest discover -s "${t}tests" -p "test_*.py"
+          done

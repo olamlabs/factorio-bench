@@ -1,0 +1,8 @@
+{
+  "name": "backup-power-dst-verifier",
+  "version": "1.0.0",
+  "title": "Backup power DST recorder",
+  "author": "Olam Labs",
+  "factorio_version": "2.0",
+  "dependencies": ["base"]
+}

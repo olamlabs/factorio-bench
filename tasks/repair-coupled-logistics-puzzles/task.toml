@@ -1,0 +1,26 @@
+schema_version = "1.4"
+
+[task]
+name = "olamlabs/repair-coupled-logistics-puzzles"
+description = "Repair four coupled logistics boards from one shared finite kit chest: an eight-way interchange, a six-item sushi sorter, a circuit lane and a cut-set balancer."
+keywords = ["factorio", "computer-use", "desktop", "single-player", "logistics", "sushi-sorting", "lane-repair", "cut-set-balancer"]
+
+[metadata]
+author_name = "Olam Labs"
+difficulty = "hard"
+category = "games"
+tags = ["factorio", "computer-use", "single-player", "belt-routing"]
+
+[agent]
+timeout_sec = 21600
+user = "agent"
+
+[verifier]
+timeout_sec = 1800
+user = "root"
+
+[environment]
+build_timeout_sec = 3600
+cpus = 8
+memory_mb = 8192
+storage_mb = 20480

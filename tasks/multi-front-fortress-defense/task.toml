@@ -1,0 +1,26 @@
+schema_version = "1.4"
+
+[task]
+name = "olamlabs/multi-front-fortress-defense"
+description = "Coordinate repair-pack distribution, bot coverage, and wall defenses across the south and east fronts through simultaneous raids while sustaining science and evening steel."
+keywords = ["factorio", "computer-use", "desktop", "single-player"]
+
+[metadata]
+author_name = "Olam Labs"
+difficulty = "hard"
+category = "games"
+tags = ["factorio", "computer-use", "single-player"]
+
+[agent]
+timeout_sec = 21600
+user = "agent"
+
+[verifier]
+timeout_sec = 1800
+user = "root"
+
+[environment]
+build_timeout_sec = 3600
+cpus = 8
+memory_mb = 8192
+storage_mb = 20480

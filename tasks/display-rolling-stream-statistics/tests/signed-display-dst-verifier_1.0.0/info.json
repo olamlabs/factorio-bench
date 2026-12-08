@@ -1,0 +1,8 @@
+{
+  "name": "signed-display-dst-verifier",
+  "version": "1.0.0",
+  "title": "Signed display DST recorder",
+  "author": "Olam Labs",
+  "factorio_version": "2.0",
+  "dependencies": ["base"]
+}

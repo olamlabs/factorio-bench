@@ -1,0 +1,10 @@
+{
+  "name": "dual-siding-transload-dst-verifier",
+  "version": "1.0.0",
+  "title": "Dual-siding transload DST verifier",
+  "author": "Olam Labs",
+  "factorio_version": "2.0",
+  "dependencies": [
+    "base"
+  ]
+}

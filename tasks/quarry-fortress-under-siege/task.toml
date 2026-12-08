@@ -1,0 +1,26 @@
+schema_version = "1.4"
+
+[task]
+name = "olamlabs/quarry-fortress-under-siege"
+description = "Run a quarry-fed brick yard, its ammunition lifeline and a three-order Works dock through growing night raids on a locked power grid."
+keywords = ["factorio", "computer-use", "desktop", "single-player"]
+
+[metadata]
+author_name = "Olam Labs"
+difficulty = "hard"
+category = "games"
+tags = ["factorio", "computer-use", "single-player"]
+
+[agent]
+timeout_sec = 21600
+user = "agent"
+
+[verifier]
+timeout_sec = 1800
+user = "root"
+
+[environment]
+build_timeout_sec = 3600
+cpus = 8
+memory_mb = 8192
+storage_mb = 20480

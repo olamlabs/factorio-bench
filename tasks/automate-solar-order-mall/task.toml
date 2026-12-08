@@ -1,0 +1,26 @@
+schema_version = "1.4"
+
+[task]
+name = "olamlabs/automate-solar-order-mall"
+description = "Control a two-stage three-assembler mall on a tight solar microgrid with reusable FIFO order slots, exact dispatch, bounded intermediate reserves, load shedding and automatic outage recovery."
+keywords = ["factorio", "computer-use", "desktop", "single-player", "circuit-network", "inventory-control"]
+
+[metadata]
+author_name = "Olam Labs"
+difficulty = "hard"
+category = "games"
+tags = ["factorio", "computer-use", "single-player", "factory-control", "dynamic-recipes", "inventory-control"]
+
+[agent]
+timeout_sec = 21600
+user = "agent"
+
+[verifier]
+timeout_sec = 1800
+user = "root"
+
+[environment]
+build_timeout_sec = 3600
+cpus = 8
+memory_mb = 8192
+storage_mb = 20480

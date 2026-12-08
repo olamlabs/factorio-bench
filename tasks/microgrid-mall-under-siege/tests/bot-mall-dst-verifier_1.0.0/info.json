@@ -1,0 +1,10 @@
+{
+  "name": "bot-mall-dst-verifier",
+  "version": "1.0.0",
+  "title": "Microgrid mall siege DST verifier",
+  "author": "Olam Labs",
+  "factorio_version": "2.0",
+  "dependencies": [
+    "base"
+  ]
+}

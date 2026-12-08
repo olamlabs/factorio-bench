@@ -1,0 +1,26 @@
+schema_version = "1.4"
+
+[task]
+name = "olamlabs/microgrid-mall-under-siege"
+description = "Run a FIFO mall and robot-maintained wall on a finite solar and accumulator microgrid."
+keywords = ["factorio", "computer-use", "desktop", "control", "dynamic-queue", "recipe-switching"]
+
+[metadata]
+author_name = "Olam Labs"
+difficulty = "hard"
+category = "games"
+tags = ["factorio", "computer-use", "single-player", "factory-control", "dynamic-queue"]
+
+[agent]
+timeout_sec = 21600
+user = "agent"
+
+[verifier]
+timeout_sec = 1800
+user = "root"
+
+[environment]
+build_timeout_sec = 3600
+cpus = 8
+memory_mb = 8192
+storage_mb = 20480

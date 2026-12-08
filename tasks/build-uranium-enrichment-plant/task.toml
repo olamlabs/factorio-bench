@@ -1,0 +1,26 @@
+schema_version = "1.4"
+
+[task]
+name = "olamlabs/build-uranium-enrichment-plant"
+description = "Commission an empty-pad enrichment and dual-fuel plant with visible custom recipes and sustained production across bounded supply and dispatch disruptions."
+keywords = ["factorio", "computer-use", "desktop", "single-player"]
+
+[metadata]
+author_name = "Olam Labs"
+difficulty = "hard"
+category = "games"
+tags = ["factorio", "computer-use", "single-player", "production", "kovarex"]
+
+[agent]
+timeout_sec = 21600
+user = "agent"
+
+[verifier]
+timeout_sec = 1800
+user = "root"
+
+[environment]
+build_timeout_sec = 3600
+cpus = 8
+memory_mb = 8192
+storage_mb = 20480

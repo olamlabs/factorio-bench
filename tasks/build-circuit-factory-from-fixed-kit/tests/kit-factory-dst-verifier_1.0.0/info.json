@@ -1,0 +1,8 @@
+{
+  "name": "kit-factory-dst-verifier",
+  "version": "1.0.0",
+  "title": "Kit factory DST verifier",
+  "author": "Olam Labs",
+  "factorio_version": "2.0",
+  "dependencies": ["base"]
+}

@@ -1,0 +1,87 @@
+#!/usr/bin/env python3
+import os
+import subprocess
+import sys
+import tempfile
+
+REAL = "/usr/bin/scrot"
+SHORT_VALUED = set("aCDdeFlMqtwZ")
+LONG_VALUED = {"--autoselect", "--class", "--display", "--delay", "--exec", "--file", "--line",
+               "--monitor", "--quality", "--thumb", "--window", "--compression", "--format"}
+UNSTAGED = {"-h", "--help", "-v", "--version", "-e", "--exec", "-t", "--thumb", "--list-options"}
+
+
+def real():
+    os.execv(REAL, [REAL, *sys.argv[1:]])
+
+
+def output_slot(args):
+    slot, overwrite, i = None, False, 0
+    while i < len(args):
+        a = args[i]
+        if a == "--":
+            return (("plain", i + 1) if i + 1 < len(args) else slot), overwrite
+        if a.startswith("--"):
+            name, _, value = a.partition("=")
+            if name in UNSTAGED:
+                return None, overwrite
+            if name == "--overwrite":
+                overwrite = True
+            if name == "--file":
+                slot = ("--file=", i) if value else ("plain", i + 1)
+            if name in LONG_VALUED and not value:
+                i += 1
+        elif a.startswith("-") and len(a) > 1:
+            for j, c in enumerate(a[1:], 1):
+                if "-" + c in UNSTAGED:
+                    return None, overwrite
+                if c == "o":
+                    overwrite = True
+                if c in SHORT_VALUED:
+                    if c == "F":
+                        slot = ("-F" + a[1:j], i) if j + 1 < len(a) else ("plain", i + 1)
+                    if j + 1 == len(a):
+                        i += 1
+                    break
+        else:
+            slot = ("plain", i)
+        i += 1
+    return slot, overwrite
+
+
+def main():
+    args = sys.argv[1:]
+    slot, overwrite = output_slot(args)
+    if slot is None or slot[1] >= len(args):
+        real()
+    prefix, index = slot
+    if prefix == "plain":
+        prefix = ""
+    elif prefix.startswith("-F"):
+        prefix = args[index][: args[index].index("F") + 1]
+    path = args[index][len(prefix):]
+    if path in ("", "-") or "$" in path:
+        real()
+    target = os.path.abspath(path)
+    folder, base = os.path.split(target)
+    stem, ext = os.path.splitext(base)
+    fd, staged = tempfile.mkstemp(prefix=f".{stem}.", suffix=ext or ".png", dir=folder)
+    os.close(fd)
+    staged_args = list(args)
+    staged_args[index] = prefix + staged
+    code = subprocess.call([REAL, "-o", *staged_args])
+    if code != 0:
+        os.unlink(staged)
+        sys.exit(code)
+    final, n = target, 0
+    while not overwrite and os.path.exists(final):
+        final = os.path.join(folder, f"{stem}_{n:03d}{ext}")
+        n += 1
+    mask = os.umask(0)
+    os.umask(mask)
+    os.chmod(staged, 0o666 & ~mask)
+    os.replace(staged, final)
+
+
+if __name__ == "__main__":
+    main()

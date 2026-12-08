@@ -1,0 +1,8 @@
+{
+  "name": "build-to-spec-dst-verifier",
+  "version": "1.0.0",
+  "title": "Build to spec DST verifier",
+  "author": "Olam Labs",
+  "factorio_version": "2.0",
+  "dependencies": ["base"]
+}

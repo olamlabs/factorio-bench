@@ -1,0 +1,8 @@
+{
+  "name": "breeder-enrichment-grid-dst-verifier",
+  "version": "1.0.0",
+  "title": "Breeder enrichment grid DST verifier",
+  "author": "Olam Labs",
+  "factorio_version": "2.0",
+  "dependencies": ["base", "breeder-grid >= 1.0.0"]
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "name": "north-first",
+    "burn_ceiling": 3.85,
+    "reserve_floor": 3,
+    "spent_floor": 3,
+    "phases": [
+      {"name": "opening", "seconds": 145, "mw": 3, "depot": 1, "east": 5, "west": 3, "buffer_floor": 0},
+      {"name": "north surge", "seconds": 325, "mw": 39, "depot": 2, "east": 18, "west": 6, "buffer_floor": 3850000, "steam_total_floor": 100000},
+      {"name": "quiet switch", "seconds": 120, "mw": 4, "depot": 2, "east": 3, "west": 6, "buffer_floor": 0, "steam_reserve_floor": 65000},
+      {"name": "crossfire surge", "seconds": 410, "mw": 39, "depot": 1, "east": 15, "west": 17, "buffer_floor": 3850000, "steam_total_floor": 270000}
+    ]
+  },
+  {
+    "name": "south-first",
+    "burn_ceiling": 3.85,
+    "reserve_floor": 3,
+    "spent_floor": 3,
+    "phases": [
+      {"name": "opening", "seconds": 155, "mw": 2, "depot": 2, "east": 4, "west": 4, "buffer_floor": 0},
+      {"name": "south surge", "seconds": 315, "mw": 39, "depot": 1, "east": 6, "west": 18, "buffer_floor": 3850000, "steam_total_floor": 100000},
+      {"name": "quiet switch", "seconds": 125, "mw": 5, "depot": 1, "east": 6, "west": 3, "buffer_floor": 0, "steam_reserve_floor": 65000},
+      {"name": "crossfire surge", "seconds": 405, "mw": 39, "depot": 2, "east": 17, "west": 15, "buffer_floor": 3850000, "steam_total_floor": 270000}
+    ]
+  }
+]

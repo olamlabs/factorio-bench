@@ -1,0 +1,419 @@
+{
+  "boards": [
+    {
+      "surface": "puzzle-1",
+      "sources": [
+        {
+          "name": "steel-chest",
+          "position": {
+            "y": 0.5,
+            "x": -8.5
+          },
+          "items": [
+            "iron-plate"
+          ]
+        },
+        {
+          "name": "steel-chest",
+          "position": {
+            "y": 7.5,
+            "x": -8.5
+          },
+          "items": [
+            "copper-plate"
+          ]
+        }
+      ],
+      "lanes": [
+        {
+          "item": "iron-gear-wheel",
+          "sink": {
+            "name": "steel-chest",
+            "position": {
+              "y": 0.5,
+              "x": 7.5
+            }
+          },
+          "machines": [
+            {
+              "name": "assembling-machine-1",
+              "position": {
+                "y": 0.5,
+                "x": -1.5
+              }
+            }
+          ]
+        },
+        {
+          "item": "copper-cable",
+          "sink": {
+            "name": "steel-chest",
+            "position": {
+              "y": 7.5,
+              "x": 7.5
+            }
+          },
+          "machines": [
+            {
+              "name": "assembling-machine-1",
+              "position": {
+                "y": 7.5,
+                "x": -1.5
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "surface": "puzzle-2",
+      "sources": [
+        {
+          "name": "steel-chest",
+          "position": {
+            "y": 0.5,
+            "x": -8.5
+          },
+          "items": [
+            "iron-plate"
+          ]
+        },
+        {
+          "name": "steel-chest",
+          "position": {
+            "y": 7.5,
+            "x": -8.5
+          },
+          "items": [
+            "iron-plate"
+          ]
+        }
+      ],
+      "lanes": [
+        {
+          "item": "pipe",
+          "sink": {
+            "name": "steel-chest",
+            "position": {
+              "y": 0.5,
+              "x": 7.5
+            }
+          },
+          "machines": [
+            {
+              "name": "assembling-machine-1",
+              "position": {
+                "y": 0.5,
+                "x": -4.5
+              }
+            }
+          ]
+        },
+        {
+          "item": "iron-gear-wheel",
+          "sink": {
+            "name": "steel-chest",
+            "position": {
+              "y": 7.5,
+              "x": 7.5
+            }
+          },
+          "machines": [
+            {
+              "name": "assembling-machine-1",
+              "position": {
+                "y": 7.5,
+                "x": -4.5
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "surface": "puzzle-3",
+      "sources": [
+        {
+          "name": "steel-chest",
+          "position": {
+            "y": 0.5,
+            "x": -8.5
+          },
+          "items": [
+            "iron-plate"
+          ]
+        },
+        {
+          "name": "steel-chest",
+          "position": {
+            "y": 7.5,
+            "x": -8.5
+          },
+          "items": [
+            "copper-plate"
+          ]
+        }
+      ],
+      "lanes": [
+        {
+          "item": "iron-stick",
+          "sink": {
+            "name": "steel-chest",
+            "position": {
+              "y": 0.5,
+              "x": 7.5
+            }
+          },
+          "machines": [
+            {
+              "name": "assembling-machine-1",
+              "position": {
+                "y": 0.5,
+                "x": -0.5
+              }
+            }
+          ]
+        },
+        {
+          "item": "copper-cable",
+          "sink": {
+            "name": "steel-chest",
+            "position": {
+              "y": 7.5,
+              "x": 7.5
+            }
+          },
+          "machines": [
+            {
+              "name": "assembling-machine-1",
+              "position": {
+                "y": 7.5,
+                "x": -0.5
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "surface": "puzzle-4",
+      "sources": [
+        {
+          "name": "steel-chest",
+          "position": {
+            "y": 4.5,
+            "x": -8.5
+          },
+          "items": [
+            "copper-plate",
+            "iron-plate"
+          ]
+        }
+      ],
+      "lanes": [
+        {
+          "item": "iron-gear-wheel",
+          "sink": {
+            "name": "steel-chest",
+            "position": {
+              "y": 0.5,
+              "x": 8.5
+            }
+          },
+          "machines": [
+            {
+              "name": "assembling-machine-1",
+              "position": {
+                "y": 0.5,
+                "x": 3.5
+              }
+            }
+          ]
+        },
+        {
+          "item": "copper-cable",
+          "sink": {
+            "name": "steel-chest",
+            "position": {
+              "y": 9.5,
+              "x": 8.5
+            }
+          },
+          "machines": [
+            {
+              "name": "assembling-machine-1",
+              "position": {
+                "y": 9.5,
+                "x": 3.5
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "surface": "puzzle-5",
+      "sources": [
+        {
+          "name": "steel-chest",
+          "position": {
+            "y": 0.5,
+            "x": -8.5
+          },
+          "items": [
+            "iron-ore"
+          ]
+        },
+        {
+          "name": "steel-chest",
+          "position": {
+            "y": 7.5,
+            "x": -8.5
+          },
+          "items": [
+            "copper-ore"
+          ]
+        }
+      ],
+      "lanes": [
+        {
+          "item": "iron-plate",
+          "sink": {
+            "name": "steel-chest",
+            "position": {
+              "y": 0.5,
+              "x": 7.5
+            }
+          },
+          "machines": [
+            {
+              "name": "electric-furnace",
+              "position": {
+                "y": 0.5,
+                "x": -1.5
+              }
+            }
+          ]
+        },
+        {
+          "item": "copper-plate",
+          "sink": {
+            "name": "steel-chest",
+            "position": {
+              "y": 7.5,
+              "x": 7.5
+            }
+          },
+          "machines": [
+            {
+              "name": "electric-furnace",
+              "position": {
+                "y": 7.5,
+                "x": -1.5
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "surface": "puzzle-6",
+      "sources": [
+        {
+          "name": "steel-chest",
+          "position": {
+            "y": 0.5,
+            "x": -8.5
+          },
+          "items": [
+            "iron-plate"
+          ]
+        },
+        {
+          "name": "steel-chest",
+          "position": {
+            "y": -3.5,
+            "x": 3.5
+          },
+          "items": [
+            "copper-plate"
+          ]
+        },
+        {
+          "name": "steel-chest",
+          "position": {
+            "y": 7.5,
+            "x": -8.5
+          },
+          "items": [
+            "copper-plate"
+          ]
+        },
+        {
+          "name": "steel-chest",
+          "position": {
+            "y": 11.5,
+            "x": 3.5
+          },
+          "items": [
+            "iron-plate"
+          ]
+        }
+      ],
+      "lanes": [
+        {
+          "item": "automation-science-pack",
+          "sink": {
+            "name": "steel-chest",
+            "position": {
+              "y": 0.5,
+              "x": 8.5
+            }
+          },
+          "machines": [
+            {
+              "name": "assembling-machine-1",
+              "position": {
+                "y": 0.5,
+                "x": -4.5
+              }
+            },
+            {
+              "name": "assembling-machine-1",
+              "position": {
+                "y": 0.5,
+                "x": 3.5
+              }
+            }
+          ]
+        },
+        {
+          "item": "electronic-circuit",
+          "sink": {
+            "name": "steel-chest",
+            "position": {
+              "y": 7.5,
+              "x": 8.5
+            }
+          },
+          "machines": [
+            {
+              "name": "assembling-machine-1",
+              "position": {
+                "y": 7.5,
+                "x": -4.5
+              }
+            },
+            {
+              "name": "assembling-machine-1",
+              "position": {
+                "y": 7.5,
+                "x": 3.5
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

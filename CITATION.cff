@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+title: "FactorioBench: Open Source Benchmark For Assessing Systems Thinking, Spatial Reasoning, and Technical Creativity in AI Agents With 41 Difficult Factorio Worlds"
+message: "If you use FactorioBench in your research or evaluations, please cite it using this metadata."
+type: dataset
+authors:
+  - name: "Olam Labs"
+    website: "https://olamlabs.ai"
+repository-code: "https://github.com/olamlabs/factorio-bench"
+url: "https://olamlabs.ai/research/factorio-bench"
+license: Apache-2.0
+date-released: "2026-11-24"
+keywords:
+  - factorio
+  - benchmark
+  - ai-agents
+  - computer-use
+  - systems-engineering
+  - harbor

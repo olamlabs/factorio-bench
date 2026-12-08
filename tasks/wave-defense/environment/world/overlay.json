@@ -1,0 +1,72 @@
+{
+  "engine": "2.0.77",
+  "copy": [
+    {
+      "from": "base/scenarios/wave-defense/blueprint.zip",
+      "to": "blueprint.zip",
+      "sha256": "838b40bcc6875a7826ac4ecb56db4ee516eeb32f16d3bff0e78e97349603baa9"
+    },
+    {
+      "from": "base/scenarios/wave-defense/description.json",
+      "to": "description.json",
+      "sha256": "b0d1d9b8a88f37eee88f46da6e1f42047fd1474bce13211e33fe15727243cd45"
+    },
+    {
+      "from": "base/scenarios/wave-defense/locale/en/wave-defense.cfg",
+      "to": "locale/en/wave-defense.cfg",
+      "sha256": "3d3b9fd114a1fa6df7459e8f50e1075ed1ae6a9344b9c3d68c4b8cb6abf61bc5"
+    },
+    {
+      "from": "base/script/wave-defense/wave_defense.lua",
+      "to": "wave_defense.lua",
+      "sha256": "5bf5cda33333da9971f86f0f1d7998c0b2357546b27fdd8fcd745bc187748215"
+    },
+    {
+      "from": "base/script/wave-defense/wave_defense_config.lua",
+      "to": "wave_defense_config.lua",
+      "sha256": "bbfb99b608c379c9ff56b399b02164b90bb8049d511f3d6e6818fce13e0e2bfb"
+    },
+    {
+      "from": "base/script/wave-defense/wave_defense_upgrades.lua",
+      "to": "wave_defense_upgrades.lua",
+      "sha256": "5270e3b774b07cf4d86fbb83cb739ef04643336db30c6cd02e15d71962e0a8f8"
+    }
+  ],
+  "edits": [
+    {
+      "file": "wave_defense.lua",
+      "old": "  if not player.connected then return end\n  gui_init(player)",
+      "new": "  if not player.connected then return end\n  if player.index ~= 1 then\n    player.admin = false\n    player.cheat_mode = false\n    player.clear_cursor()\n    player.clear_items_inside()\n    player.set_controller{type = defines.controllers.spectator}\n    return\n  end\n  gui_init(player)"
+    },
+    {
+      "file": "wave_defense.lua",
+      "old": "    if player.surface == surface then return end",
+      "new": "    if player.surface == surface or storage.round_start_tick then return end"
+    },
+    {
+      "file": "wave_defense.lua",
+      "old": "  if player.ticks_to_respawn then player.ticks_to_respawn = nil end",
+      "new": "  if player.ticks_to_respawn and script_data.state ~= game_state.victory then player.ticks_to_respawn = nil end"
+    },
+    {
+      "file": "wave_defense.lua",
+      "old": "  give_respawn_equipment(players(event.player_index))",
+      "new": "  if event.player_index ~= 1 then return end\n  local player = players(event.player_index)\n  give_respawn_equipment(player)\n  storage.task_character = player.character"
+    },
+    {
+      "file": "wave_defense.lua",
+      "old": "((#game.connected_players) ^ 0.5)",
+      "new": "((1) ^ 0.5)"
+    },
+    {
+      "file": "wave_defense.lua",
+      "old": "((#game.connected_players) ^ 0.75)",
+      "new": "((1) ^ 0.75)"
+    },
+    {
+      "file": "wave_defense.lua",
+      "old": "local on_rocket_launched = function(event)\n  round_won()\nend",
+      "new": "local on_rocket_launched = function(event)\n  local s = script_data\n  if s.silo and event.rocket_silo == s.silo then round_won() end\nend"
+    }
+  ]
+}

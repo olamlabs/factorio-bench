@@ -1,0 +1,8 @@
+{
+  "name": "causeway-dst-verifier",
+  "version": "1.0.0",
+  "title": "Steam causeway DST verifier",
+  "author": "Olam Labs",
+  "factorio_version": "2.0",
+  "dependencies": ["base", "steam-causeway = 1.0.0"]
+}

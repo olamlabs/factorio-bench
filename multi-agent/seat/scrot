@@ -1,0 +1,87 @@
+#!/usr/bin/python3 -I
+import os
+import subprocess
+import sys
+import tempfile
+
+REAL = "/usr/bin/scrot"
+SHORT_WITH_VALUE = set("aCDdeFlMqtwZ")
+LONG_WITH_VALUE = {"autoselect", "class", "display", "delay", "exec", "file", "line", "monitor", "quality", "thumb", "window", "compression", "format"}
+PASS_THROUGH = {"h", "v", "e", "t", "help", "version", "exec", "thumb", "list-options"}
+
+
+def plan(args):
+    targets, overwrite, i = [], False, 0
+    while i < len(args):
+        arg = args[i]
+        if arg == "--":
+            targets += [(j, None) for j in range(i + 1, len(args))]
+            break
+        if arg.startswith("--"):
+            name, eq, value = arg[2:].partition("=")
+            if name in PASS_THROUGH:
+                return None
+            overwrite |= name == "overwrite"
+            if name in LONG_WITH_VALUE and not eq:
+                i += 1
+                if name == "file":
+                    targets.append((i, None))
+            elif name == "file":
+                targets.append((i, "--file="))
+        elif arg.startswith("-") and arg != "-":
+            for k, flag in enumerate(arg[1:], 1):
+                if flag in PASS_THROUGH:
+                    return None
+                overwrite |= flag == "o"
+                if flag in SHORT_WITH_VALUE:
+                    if k == len(arg) - 1:
+                        i += 1
+                        if flag == "F":
+                            targets.append((i, None))
+                    elif flag == "F":
+                        targets.append((i, arg[: k + 1]))
+                    break
+        else:
+            targets.append((i, None))
+        i += 1
+    if len(targets) != 1:
+        return None
+    index, prefix = targets[0]
+    if index >= len(args):
+        return None
+    target = args[index][len(prefix or ""):]
+    folder = os.path.dirname(target) or "."
+    if target in ("", "-") or "%" in target or "$" in target or not os.path.isdir(folder):
+        return None
+    if os.path.lexists(target) and not overwrite:
+        return None
+    return index, prefix or "", target, folder
+
+
+def main():
+    args = sys.argv[1:]
+    found = plan(args)
+    if found is None:
+        os.execv(REAL, [REAL] + args)
+    index, prefix, target, folder = found
+    stem = os.path.basename(target)
+    suffix = os.path.splitext(stem)[1]
+    fd, staged = tempfile.mkstemp(prefix=f".{stem}.", suffix=suffix, dir=folder)
+    os.close(fd)
+    try:
+        staged_args = list(args)
+        staged_args[index] = prefix + staged
+        code = subprocess.call([REAL, "-o"] + staged_args)
+        if code == 0:
+            umask = os.umask(0)
+            os.umask(umask)
+            os.chmod(staged, 0o666 & ~umask)
+            os.replace(staged, target)
+        return code
+    finally:
+        if os.path.lexists(staged):
+            os.unlink(staged)
+
+
+if __name__ == "__main__":
+    sys.exit(main())

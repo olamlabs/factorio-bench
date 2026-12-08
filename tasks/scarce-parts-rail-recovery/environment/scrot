@@ -1,0 +1,39 @@
+#!/bin/bash
+# Atomic scrot: the screenshot is written to a temporary file beside the target and renamed into place, so a reader never sees a partly written image.
+set -u
+real=/usr/bin/scrot
+args=("$@")
+target=-1
+takes_value='^-(a|d|e|k|l|n|q|t|w|D|F|M|S|C)$|^--(autoselect|delay|exec|line|note|quality|thumb|window|display|file|monitor|script|class)$'
+skip=0
+for i in "${!args[@]}"; do
+  a=${args[$i]}
+  if (( skip )); then skip=0; continue; fi
+  case $a in
+    -e|--exec|--exec=*) exec "$real" "$@" ;;
+    -F|--file) target=$((i + 1)); skip=1; continue ;;
+    --file=*) exec "$real" "$@" ;;
+    --) continue ;;
+    -?*) [[ $a =~ $takes_value ]] && skip=1; continue ;;
+    *) target=$i ;;
+  esac
+done
+(( target < 0 || target >= ${#args[@]} )) && exec "$real" "$@"
+out=${args[$target]}
+[[ $out == - ]] && exec "$real" "$@"
+dir=$(dirname -- "$out")
+base=$(basename -- "$out")
+ext=${base##*.}
+[[ $ext == "$base" ]] && ext=png
+tmp=$(mktemp -p "$dir" ".${base%.*}.XXXXXX") || exit $?
+rm -f -- "$tmp"
+tmp="$tmp.$ext"
+args[$target]=$tmp
+"$real" -o "${args[@]}"
+rc=$?
+if (( rc == 0 )) && [[ -s $tmp ]]; then
+  mv -f -- "$tmp" "$out"
+else
+  rm -f -- "$tmp"
+fi
+exit $rc

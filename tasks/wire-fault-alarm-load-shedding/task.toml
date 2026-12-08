@@ -1,0 +1,26 @@
+schema_version = "1.4"
+
+[task]
+name = "olamlabs/wire-fault-alarm-load-shedding"
+description = "Commission a ten-panel annunciator from live circuit signals, including a rolling fault-storm counter and an acknowledge-latched escalation, and use it to drive a load-shedding power switch and a gear-factory inserter, judged tick by tick through unseen overlapping fault sequences."
+keywords = ["factorio", "computer-use", "desktop", "single-player", "circuit-network"]
+
+[metadata]
+author_name = "Olam Labs"
+difficulty = "hard"
+category = "games"
+tags = ["factorio", "computer-use", "single-player", "factory-control", "circuit-network"]
+
+[agent]
+timeout_sec = 21600
+user = "agent"
+
+[verifier]
+timeout_sec = 1800
+user = "root"
+
+[environment]
+build_timeout_sec = 3600
+cpus = 8
+memory_mb = 12288
+storage_mb = 10240

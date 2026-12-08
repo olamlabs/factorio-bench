@@ -1,0 +1,670 @@
+[
+ {
+  "id": "p1",
+  "closures": [
+   [
+    0,
+    14
+   ]
+  ],
+  "gates": [
+   [
+    6,
+    7.5
+   ],
+   [
+    11,
+    12
+   ]
+  ],
+  "pulses": [
+   [
+    1,
+    2.5
+   ],
+   [
+    6,
+    7.5
+   ],
+   [
+    11,
+    12.5
+   ]
+  ],
+  "surges": [
+   [
+    6.5,
+    8
+   ],
+   [
+    11.5,
+    13
+   ]
+  ],
+  "raids": [
+   {
+    "at": 1,
+    "specs": [
+     {
+      "route": "seam",
+      "units": {
+       "small-biter": 10,
+       "small-spitter": 4
+      }
+     }
+    ]
+   },
+   {
+    "at": 6.5,
+    "specs": [
+     {
+      "route": "crossover",
+      "units": {
+       "small-biter": 12,
+       "small-spitter": 4
+      }
+     }
+    ]
+   },
+   {
+    "at": 10,
+    "specs": [
+     {
+      "route": "seam",
+      "units": {
+       "small-biter": 8,
+       "small-spitter": 3
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p2",
+  "closures": [
+   [
+    0.5,
+    14
+   ]
+  ],
+  "gates": [
+   [
+    5.5,
+    6.5
+   ],
+   [
+    9,
+    10.5
+   ]
+  ],
+  "pulses": [
+   [
+    3,
+    4.5
+   ],
+   [
+    8,
+    9.5
+   ],
+   [
+    12,
+    13.5
+   ]
+  ],
+  "surges": [
+   [
+    5,
+    6.5
+   ],
+   [
+    9,
+    10.5
+   ],
+   [
+    12.5,
+    14
+   ]
+  ],
+  "raids": [
+   {
+    "at": 2.5,
+    "specs": [
+     {
+      "route": "seam",
+      "units": {
+       "small-biter": 8,
+       "small-spitter": 3
+      }
+     },
+     {
+      "route": "crossover",
+      "units": {
+       "small-biter": 8,
+       "small-spitter": 3
+      }
+     }
+    ]
+   },
+   {
+    "at": 8,
+    "specs": [
+     {
+      "route": "crossover",
+      "units": {
+       "small-biter": 10,
+       "small-spitter": 4
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p3",
+  "closures": [
+   [
+    0,
+    6.5
+   ],
+   [
+    7,
+    14
+   ]
+  ],
+  "gates": [
+   [
+    7,
+    8.5
+   ],
+   [
+    11.5,
+    12.5
+   ]
+  ],
+  "pulses": [
+   [
+    0,
+    1.5
+   ],
+   [
+    7.5,
+    9
+   ],
+   [
+    11.5,
+    13
+   ]
+  ],
+  "surges": [
+   [
+    1,
+    2.5
+   ],
+   [
+    8,
+    9.5
+   ],
+   [
+    12,
+    13.5
+   ]
+  ],
+  "raids": [
+   {
+    "at": 4,
+    "specs": [
+     {
+      "route": "seam",
+      "units": {
+       "small-biter": 14,
+       "small-spitter": 5
+      }
+     }
+    ]
+   },
+   {
+    "at": 9,
+    "specs": [
+     {
+      "route": "crossover",
+      "units": {
+       "small-biter": 10,
+       "small-spitter": 4
+      }
+     }
+    ]
+   },
+   {
+    "at": 11,
+    "specs": [
+     {
+      "route": "seam",
+      "units": {
+       "small-biter": 8,
+       "small-spitter": 3
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p4",
+  "closures": [
+   [
+    1,
+    14
+   ]
+  ],
+  "gates": [
+   [
+    8,
+    9.5
+   ]
+  ],
+  "pulses": [
+   [
+    2,
+    3.5
+   ],
+   [
+    9,
+    10.5
+   ]
+  ],
+  "surges": [
+   [
+    9.5,
+    11
+   ],
+   [
+    12.5,
+    14
+   ]
+  ],
+  "raids": [
+   {
+    "at": 5.5,
+    "specs": [
+     {
+      "route": "seam",
+      "units": {
+       "small-biter": 10,
+       "small-spitter": 4
+      }
+     },
+     {
+      "route": "crossover",
+      "units": {
+       "small-biter": 10,
+       "small-spitter": 4
+      }
+     }
+    ]
+   },
+   {
+    "at": 10.5,
+    "specs": [
+     {
+      "route": "seam",
+      "units": {
+       "small-biter": 8,
+       "small-spitter": 3
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p5",
+  "closures": [
+   [
+    0,
+    7
+   ],
+   [
+    7.5,
+    14
+   ]
+  ],
+  "gates": [
+   [
+    5.5,
+    7
+   ],
+   [
+    11,
+    12.5
+   ]
+  ],
+  "pulses": [
+   [
+    1,
+    2
+   ],
+   [
+    6,
+    7
+   ],
+   [
+    10,
+    11
+   ],
+   [
+    13,
+    14
+   ]
+  ],
+  "surges": [
+   [
+    6.5,
+    7.5
+   ],
+   [
+    10.5,
+    11.5
+   ],
+   [
+    13,
+    14
+   ]
+  ],
+  "raids": [
+   {
+    "at": 0.5,
+    "specs": [
+     {
+      "route": "crossover",
+      "units": {
+       "small-biter": 14,
+       "small-spitter": 5
+      }
+     }
+    ]
+   },
+   {
+    "at": 6,
+    "specs": [
+     {
+      "route": "seam",
+      "units": {
+       "small-biter": 12,
+       "small-spitter": 4
+      }
+     }
+    ]
+   },
+   {
+    "at": 11,
+    "specs": [
+     {
+      "route": "crossover",
+      "units": {
+       "small-biter": 8,
+       "small-spitter": 3
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p6",
+  "closures": [
+   [
+    0,
+    12
+   ],
+   [
+    12.5,
+    14
+   ]
+  ],
+  "gates": [
+   [
+    6.5,
+    8
+   ]
+  ],
+  "pulses": [
+   [
+    2.5,
+    4
+   ],
+   [
+    11,
+    12.5
+   ]
+  ],
+  "surges": [
+   [
+    5.5,
+    7
+   ],
+   [
+    11.5,
+    13
+   ]
+  ],
+  "raids": [
+   {
+    "at": 3,
+    "specs": [
+     {
+      "route": "seam",
+      "units": {
+       "small-biter": 16,
+       "small-spitter": 6
+      }
+     }
+    ]
+   },
+   {
+    "at": 7.5,
+    "specs": [
+     {
+      "route": "crossover",
+      "units": {
+       "small-biter": 8,
+       "small-spitter": 3
+      }
+     }
+    ]
+   },
+   {
+    "at": 11,
+    "specs": [
+     {
+      "route": "seam",
+      "units": {
+       "small-biter": 6,
+       "small-spitter": 2
+      }
+     },
+     {
+      "route": "crossover",
+      "units": {
+       "small-biter": 6,
+       "small-spitter": 2
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p7",
+  "closures": [
+   [
+    0.5,
+    6
+   ],
+   [
+    6.5,
+    14
+   ]
+  ],
+  "gates": [
+   [
+    9,
+    10.5
+   ],
+   [
+    11.5,
+    12.5
+   ]
+  ],
+  "pulses": [
+   [
+    5,
+    8.5
+   ],
+   [
+    12,
+    13.5
+   ]
+  ],
+  "surges": [
+   [
+    7,
+    10.5
+   ],
+   [
+    12.5,
+    14
+   ]
+  ],
+  "raids": [
+   {
+    "at": 1.5,
+    "specs": [
+     {
+      "route": "crossover",
+      "units": {
+       "small-biter": 12,
+       "small-spitter": 4
+      }
+     }
+    ]
+   },
+   {
+    "at": 7,
+    "specs": [
+     {
+      "route": "seam",
+      "units": {
+       "small-biter": 12,
+       "small-spitter": 5
+      }
+     }
+    ]
+   },
+   {
+    "at": 10,
+    "specs": [
+     {
+      "route": "crossover",
+      "units": {
+       "small-biter": 6,
+       "small-spitter": 2
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p8",
+  "closures": [
+   [
+    0,
+    3
+   ],
+   [
+    3.25,
+    8
+   ],
+   [
+    8.5,
+    14
+   ]
+  ],
+  "gates": [
+   [
+    5.5,
+    6.5
+   ],
+   [
+    8,
+    9
+   ],
+   [
+    10.5,
+    11.5
+   ]
+  ],
+  "pulses": [
+   [
+    0,
+    1.5
+   ],
+   [
+    6,
+    7.5
+   ],
+   [
+    10.5,
+    12
+   ]
+  ],
+  "surges": [
+   [
+    3,
+    4.5
+   ],
+   [
+    7,
+    8.5
+   ],
+   [
+    11,
+    12.5
+   ]
+  ],
+  "raids": [
+   {
+    "at": 4.5,
+    "specs": [
+     {
+      "route": "seam",
+      "units": {
+       "small-biter": 12,
+       "small-spitter": 4
+      }
+     },
+     {
+      "route": "crossover",
+      "units": {
+       "small-biter": 12,
+       "small-spitter": 4
+      }
+     }
+    ]
+   },
+   {
+    "at": 9.5,
+    "specs": [
+     {
+      "route": "seam",
+      "units": {
+       "small-biter": 8,
+       "small-spitter": 3
+      }
+     }
+    ]
+   }
+  ]
+ }
+]

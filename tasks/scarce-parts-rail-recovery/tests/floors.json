@@ -1,0 +1,236 @@
+{
+ "per_minute": {
+  "mined": {
+   "coal": 168,
+   "iron-ore": 237,
+   "copper-ore": 231,
+   "stone": 317
+  },
+  "used": {
+   "coal": 181,
+   "iron-ore": 420,
+   "copper-ore": 280,
+   "stone": 308
+  },
+  "produced": {
+   "iron-plate": 420,
+   "copper-plate": 280,
+   "stone-brick": 154
+  },
+  "rail": {
+   "coal": 135,
+   "iron-ore": 207,
+   "copper-ore": 207,
+   "stone": 311
+  },
+  "coal_export": 168
+ },
+ "furnace_fuel_draw_per_minute": 3,
+ "destination_drop_cap": {
+  "coal": 264,
+  "iron-ore": 1697,
+  "copper-ore": 423,
+  "stone": 466
+ },
+ "receivers": {
+  "coal": [
+   [
+    283,
+    95
+   ],
+   [
+    -61,
+    -49
+   ]
+  ],
+  "iron-ore": [
+   [
+    -149,
+    11
+   ]
+  ],
+  "copper-ore": [
+   [
+    151,
+    3
+   ]
+  ],
+  "stone": [
+   [
+    215,
+    27
+   ]
+  ]
+ },
+ "settle": 18000,
+ "hold": 32400,
+ "closing_per_minute": {
+  "mined": {
+   "coal": 168
+  },
+  "produced": {
+   "iron-plate": 420,
+   "copper-plate": 280,
+   "stone-brick": 108
+  }
+ },
+ "protected": {
+  "seam": [
+   [
+    0,
+    105
+   ],
+   [
+    45,
+    135
+   ]
+  ],
+  "iron_works": [
+   [
+    -125,
+    20
+   ],
+   [
+    -100,
+    62
+   ]
+  ]
+ },
+ "closing": 10800,
+ "originals": {
+  "seam": [
+   [
+    "steel-chest",
+    44.5,
+    107.5
+   ],
+   [
+    "straight-rail",
+    37,
+    105
+   ],
+   [
+    "straight-rail",
+    39,
+    105
+   ],
+   [
+    "straight-rail",
+    41,
+    105
+   ],
+   [
+    "straight-rail",
+    43,
+    105
+   ],
+   [
+    "straight-rail",
+    45,
+    105
+   ]
+  ],
+  "iron_works": [
+   [
+    "curved-rail-b",
+    -125,
+    23
+   ],
+   [
+    "steel-chest",
+    -110.5,
+    27.5
+   ],
+   [
+    "steel-chest",
+    -110.5,
+    29.5
+   ],
+   [
+    "steel-furnace",
+    -117,
+    34
+   ],
+   [
+    "steel-furnace",
+    -117,
+    37
+   ],
+   [
+    "steel-furnace",
+    -117,
+    40
+   ],
+   [
+    "steel-furnace",
+    -117,
+    43
+   ],
+   [
+    "steel-furnace",
+    -117,
+    46
+   ],
+   [
+    "steel-furnace",
+    -117,
+    49
+   ],
+   [
+    "steel-furnace",
+    -117,
+    52
+   ],
+   [
+    "steel-furnace",
+    -117,
+    55
+   ],
+   [
+    "steel-furnace",
+    -112,
+    34
+   ],
+   [
+    "steel-furnace",
+    -112,
+    37
+   ],
+   [
+    "steel-furnace",
+    -112,
+    40
+   ],
+   [
+    "steel-furnace",
+    -112,
+    43
+   ],
+   [
+    "steel-furnace",
+    -112,
+    46
+   ],
+   [
+    "steel-furnace",
+    -112,
+    49
+   ],
+   [
+    "steel-furnace",
+    -112,
+    52
+   ],
+   [
+    "steel-furnace",
+    -112,
+    55
+   ],
+   [
+    "straight-rail",
+    -122,
+    20
+   ]
+  ]
+ }
+}

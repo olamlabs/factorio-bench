@@ -1,0 +1,26 @@
+schema_version = "1.4"
+
+[task]
+name = "olamlabs/ration-coal-for-backup-power"
+description = "Choose automatic steam and load-shedding control that preserves critical power, delivers noncritical service, and stays within a finite coal budget."
+keywords = ["factorio", "computer-use", "single-player", "desktop", "circuit-network", "power-control"]
+
+[metadata]
+author_name = "Olam Labs"
+difficulty = "hard"
+category = "games"
+tags = ["factorio", "computer-use", "circuit-network", "power-control"]
+
+[agent]
+timeout_sec = 21600
+user = "agent"
+
+[verifier]
+timeout_sec = 1800
+user = "root"
+
+[environment]
+build_timeout_sec = 3600
+cpus = 8
+memory_mb = 8192
+storage_mb = 20480

@@ -1,0 +1,55 @@
+# Example Harbor Multiagent job config for a 4-agent mixed-model team on FactorioBench.
+#
+# Run from the repository root after generating tasks with multi-agent/generate.py:
+#   export OPENAI_API_KEY="..." ANTHROPIC_API_KEY="..." GEMINI_API_KEY="..."
+#   harbor run -c multi-agent/job.yaml
+#
+# Mix harnesses or models freely across seats (e.g. codex, claude-code, antigravity-cli,
+# gemini-cli); each seat entry must match one [agents.seat-N] in the generated task.toml.
+
+jobs_dir: jobs
+n_attempts: 2
+timeout_multiplier: 1.0
+n_concurrent_trials: 1
+quiet: false
+
+environment:
+  # Any Harbor environment that supports Docker Compose works:
+  # docker, podman, gke, daytona, ec2, or modal (with kwargs: {modal_vm_runtime: true}).
+  type: docker
+  force_build: false
+  delete: true
+
+participants:
+  - seat: seat-1
+    name: codex
+    model_name: openai/gpt-6.2-sol
+    model_api_key_name: OPENAI_API_KEY
+    kwargs:
+      reasoning_effort: high
+      reasoning_summary: auto
+  - seat: seat-2
+    name: claude-code
+    model_name: anthropic/claude-opus-5-5
+    model_api_key_name: ANTHROPIC_API_KEY
+    kwargs:
+      reasoning_effort: high
+      thinking_display: summarized
+  - seat: seat-3
+    name: antigravity-cli
+    model_name: gemini/gemini-4-neon
+    model_api_key_name: GEMINI_API_KEY
+    kwargs:
+      reasoning_effort: high
+  - seat: seat-4
+    name: codex
+    model_name: openai/gpt-6.2-astra
+    model_api_key_name: OPENAI_API_KEY
+    kwargs:
+      reasoning_effort: high
+      reasoning_summary: auto
+
+# Point to a single generated task or the entire generated directory:
+tasks:
+  - path: multi-agent/tasks/build-compact-13-lane-balancer
+  # - path: multi-agent/tasks

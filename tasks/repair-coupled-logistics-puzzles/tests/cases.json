@@ -1,0 +1,227 @@
+{
+ "1": [
+  {}
+ ],
+ "2": [
+  {
+   "label": "cycle",
+   "cycles": [
+    [
+     "iron-plate",
+     "copper-plate",
+     "steel-plate",
+     "coal",
+     "stone",
+     "plastic-bar"
+    ],
+    [
+     "coal",
+     "stone",
+     "plastic-bar",
+     "iron-plate",
+     "copper-plate",
+     "steel-plate"
+    ]
+   ]
+  },
+  {
+   "label": "reversed",
+   "cycles": [
+    [
+     "plastic-bar",
+     "stone",
+     "coal",
+     "steel-plate",
+     "copper-plate",
+     "iron-plate"
+    ],
+    [
+     "coal",
+     "steel-plate",
+     "copper-plate",
+     "iron-plate",
+     "plastic-bar",
+     "stone"
+    ]
+   ]
+  },
+  {
+   "label": "bursts",
+   "cycles": [
+    [
+     "iron-plate",
+     "iron-plate",
+     "iron-plate",
+     "copper-plate",
+     "copper-plate",
+     "steel-plate",
+     "steel-plate",
+     "coal",
+     "coal",
+     "stone",
+     "stone",
+     "plastic-bar"
+    ],
+    [
+     "steel-plate",
+     "steel-plate",
+     "coal",
+     "coal",
+     "stone",
+     "stone",
+     "plastic-bar",
+     "iron-plate",
+     "iron-plate",
+     "iron-plate",
+     "copper-plate",
+     "copper-plate"
+    ]
+   ]
+  },
+  {
+   "label": "lane-split",
+   "cycles": [
+    [
+     "iron-plate",
+     "copper-plate",
+     "steel-plate"
+    ],
+    [
+     "coal",
+     "stone",
+     "plastic-bar"
+    ]
+   ]
+  },
+  {
+   "label": "plastic-heavy",
+   "cycles": [
+    [
+     "plastic-bar",
+     "plastic-bar",
+     "plastic-bar",
+     "iron-plate",
+     "copper-plate",
+     "steel-plate",
+     "coal",
+     "stone"
+    ],
+    [
+     "stone",
+     "stone",
+     "coal",
+     "iron-plate",
+     "steel-plate",
+     "copper-plate"
+    ]
+   ]
+  }
+ ],
+ "3": [
+  {}
+ ],
+ "4": [
+  {
+   "label": "1234>1234"
+  },
+  {
+   "label": "2>3"
+  },
+  {
+   "label": "4>1"
+  },
+  {
+   "label": "3>24"
+  },
+  {
+   "label": "1>12"
+  },
+  {
+   "label": "2>34"
+  },
+  {
+   "label": "3>1234"
+  },
+  {
+   "label": "4>1234"
+  },
+  {
+   "label": "34>2"
+  },
+  {
+   "label": "12>4"
+  },
+  {
+   "label": "24>13"
+  },
+  {
+   "label": "34>14"
+  },
+  {
+   "label": "14>23"
+  },
+  {
+   "label": "13>1234"
+  },
+  {
+   "label": "24>1234"
+  },
+  {
+   "label": "123>4"
+  },
+  {
+   "label": "234>1"
+  },
+  {
+   "label": "134>23"
+  },
+  {
+   "label": "124>34"
+  },
+  {
+   "label": "234>123"
+  },
+  {
+   "label": "134>124"
+  },
+  {
+   "label": "124>234"
+  },
+  {
+   "label": "124>1234"
+  },
+  {
+   "label": "234>1234"
+  },
+  {
+   "label": "1234>2"
+  },
+  {
+   "label": "1234>4"
+  },
+  {
+   "label": "1234>12"
+  },
+  {
+   "label": "1234>34"
+  },
+  {
+   "label": "1234>123"
+  },
+  {
+   "label": "1234>234"
+  },
+  {
+   "label": "1>2"
+  },
+  {
+   "label": "2>1234"
+  },
+  {
+   "label": "123>14"
+  },
+  {
+   "label": "1234>3"
+  }
+ ]
+}

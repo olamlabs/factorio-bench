@@ -1,0 +1,57 @@
+#!/usr/local/bin/python3 -I
+import os
+import subprocess
+import sys
+
+REAL = "/usr/bin/scrot"
+VALUE_SHORT = set("aCDdeFlMqtwZ")
+VALUE_LONG = {"autoselect", "class", "display", "delay", "exec", "file", "line", "monitor", "quality", "thumb", "window", "compression", "format"}
+PASSTHROUGH = {"--exec", "--thumb", "--help", "--version", "--list-options"}
+
+args = sys.argv[1:]
+target = None
+i = 0
+while i < len(args):
+    a = args[i]
+    if a == "--":
+        if i + 1 < len(args):
+            target = i + 1
+        break
+    if a.split("=", 1)[0] in PASSTHROUGH:
+        os.execv(REAL, [REAL] + args)
+    if a.startswith("--"):
+        name = a[2:].split("=", 1)[0]
+        if name == "file":
+            target = None if "=" in a else i + 1
+        if name in VALUE_LONG and "=" not in a:
+            i += 1
+    elif a.startswith("-") and len(a) > 1:
+        for j, c in enumerate(a[1:], 1):
+            if c in "ehtv":
+                os.execv(REAL, [REAL] + args)
+            if c in VALUE_SHORT:
+                if j == len(a) - 1:
+                    if c == "F":
+                        target = i + 1
+                    i += 1
+                elif c == "F":
+                    target = None
+                break
+    else:
+        target = i
+    i += 1
+
+if target is None or target >= len(args) or args[target] == "-" or "%" in args[target] or "$" in args[target]:
+    os.execv(REAL, [REAL] + args)
+
+final = args[target]
+head, tail = os.path.split(final)
+stem, ext = os.path.splitext(tail)
+staged = os.path.join(head, ".%s.%d.staging%s" % (stem, os.getpid(), ext))
+args[target] = staged
+code = subprocess.call([REAL] + args)
+if code == 0 and os.path.exists(staged):
+    os.replace(staged, final)
+elif os.path.exists(staged):
+    os.unlink(staged)
+sys.exit(code)

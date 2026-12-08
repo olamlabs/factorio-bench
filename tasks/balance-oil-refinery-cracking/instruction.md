@@ -1,0 +1,19 @@
+You're playing Factorio 2.0 on this Linux desktop (`DISPLAY=:99`, 1280×720) as the normal engineer using default controls. You have full internet access, and `xdotool` and `scrot` are installed — feel free to read or download anything online to assist you (docs, recipes, controls, tools, packages), and write scripts, bots, or any other programs to help you play. Game interaction goes through the display, mouse, and keyboard, which you can drive manually or with your own programs as you wish. The map editor, blueprint library, and blueprint string import/export are disabled (normal in-world copy and paste works fine).
+
+The game automatically pauses while you think or run non-display commands, and advances while a command touches the display (plus a brief moment after) — so thinking and scripting time doesn't cost you in-game time, and a plain `sleep` won't advance the factory unless a display action is running. However, your session has a 6-hour total wall-clock time limit (you can check elapsed time with `ps -o etime= -p 1`). There is no user — once you end your turn, or if the session hits 6 hours before you end your turn, your session ends and your factory is graded automatically from what you left off, as described below.
+
+**Goal:** Control this refinery so it keeps itself powered and supplies heavy oil, light oil and petroleum gas as demand shifts. It needs to hold up without you babysitting it.
+
+After handoff the plant starts with empty product lines and tanks, **34,000 crude oil** in the sealed supply tanks, **38 solid fuel** in the starter chest and a primed boiler inserter. Water is unlimited, but crude and starter fuel are not replenished. It warms up without withdrawals, then serves these loads in order. Nothing resets between loads: whatever oil, fuel and steam you have left carries forward.
+
+| Load | Heavy oil/s | Light oil/s | Petroleum gas/s |
+| --- | ---: | ---: | ---: |
+| Heavy-oil demand | 4 | 0.5 | 1 |
+| Petroleum surge | 0.5 | 2 | 25 |
+| Light oil only | 0 | 8 | 0 |
+| Mixed demand | 1 | 2 | 18 |
+
+- Keep every active customer supplied. Maintain **1,000–2,500 heavy oil**, **2,100–5,000 light oil** and **2,200–6,400 petroleum gas** on average across each operating window during service (brief transition excursions are acceptable). Produce at least **250 new heavy oil** across the four loads. Avoid output blockages and discard no product during service.
+- The boiler and steam engines are the only source of power for the refinery, pumps, crackers and their controller. During the petroleum surge three fixed radars switch on, adding **900 kW** of demand to that same grid. The fixed fuel branch draws light oil when the light tank is above **4,200**, and turns it into solid fuel for the same grid. Make at least **one new solid fuel** during service and keep the grid powered through every load, including the radars (brief low-power or outage transients are tolerated, but sustained or repeated outages fail). A dry reserve can leave the plant unable to pump or make more fuel.
+- Upper poles report tank levels and the solid-fuel chest count on shared red. The lower **H E**, **L E** and **Crude E** ports each accept positive virtual **E** on a separate green network to run heavy cracking, light cracking and crude feed. **Waste W** accepts positive **W** to drain all products. Without those signals, the pumps stay off. H and Crude also carry the readings on red.
+- Use only the supplied controllers and poles, and wire only to the marked small-pole ports (not the indicator lamps beside them or the plant's big electric poles). Preserve the machinery, pipes, recipes, fluid sources, steam grid, fuel feed, actuator conditions and existing wires. Don't change or hand-feed the fuel system. Build through the normal UI; don't import external blueprints or use the editor or administrative commands. You can copy and paste your own builds.
