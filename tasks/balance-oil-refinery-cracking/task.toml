@@ -2,7 +2,7 @@ schema_version = "1.4"
 
 [task]
 name = "olamlabs/balance-oil-refinery-cracking"
-description = "Build a circuit controller that keeps a self-powered oil refinery online and balanced through chained heavy-oil, light-oil, and petroleum-gas demand shifts."
+description = "Wire up a self-powered oil refinery on a fixed crude oil supply so it automatically balances cracking across heavy oil, light oil, and petroleum gas as demand shifts back and forth."
 keywords = ["factorio", "computer-use", "single-player", "desktop", "factory-control", "circuits", "fluids"]
 
 [metadata]

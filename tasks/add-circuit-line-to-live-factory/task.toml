@@ -2,7 +2,7 @@ schema_version = "1.4"
 
 [task]
 name = "olamlabs/add-circuit-line-to-live-factory"
-description = "Build an electronic circuit line for the mill's new north-bank dispatch berth and sustain dispatch, smelting, and both science lines unattended."
+description = "Build a new green-circuit production line inside an already running factory and deliver circuits to a north-bank shipping chest without starving existing smelting, power, or red and green science."
 keywords = ["factorio", "computer-use", "desktop", "single-player"]
 
 [metadata]

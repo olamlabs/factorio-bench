@@ -2,7 +2,7 @@ schema_version = "1.4"
 
 [task]
 name = "olamlabs/display-rolling-stream-statistics"
-description = "Display a resettable sampled stream's epoch mean and its 15-sample rolling mean, maximum, minimum and median as signed decimals using as few combinators as possible."
+description = "Wire a nine-panel combinator display that tracks a live stream of signed numbers, showing the overall mean plus a 15-sample rolling mean, min, max, and median using as few combinators as possible."
 keywords = ["factorio", "computer-use", "desktop", "single-player", "circuits"]
 
 [metadata]

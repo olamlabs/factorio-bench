@@ -2,7 +2,7 @@ schema_version = "1.4"
 
 [task]
 name = "olamlabs/expand-live-chemical-science-plant"
-description = "Expand the chemical science works while both dispatch bays and the neighboring production lines stay serviceable."
+description = "Scale up a running chemical science factory to hit higher science and rail output targets while working around locked robot recipes, limited stores, and neighboring lines that have to stay online."
 keywords = ["factorio", "computer-use", "desktop", "single-player"]
 
 [metadata]

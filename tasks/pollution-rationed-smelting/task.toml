@@ -2,7 +2,7 @@ schema_version = "1.4"
 
 [task]
 name = "olamlabs/pollution-rationed-smelting"
-description = "Run the iron works, steel, magazines and research on one rate-limited coal seam with locked power and a finite module case, and keep the coal field and haul standing against pollution-driven raids, shift after shift without the engineer."
+description = "Finish connecting an iron annex and run smelting, ammo, and science off the last remaining coal seam with locked power and limited modules, while defending the coal field and haul route against pollution-driven biter raids."
 keywords = ["factorio", "computer-use", "desktop", "single-player"]
 
 [metadata]

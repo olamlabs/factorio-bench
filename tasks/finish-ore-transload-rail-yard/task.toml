@@ -2,7 +2,7 @@ schema_version = "1.4"
 
 [task]
 name = "olamlabs/finish-ore-transload-rail-yard"
-description = "Complete a staggered mixed-cargo transload yard, sharing six compressed ore outlets and a coal-limited steam grid through changing train arrivals and competing load."
+description = "Finish wiring and belting a half-built two-siding train yard where mixed iron-and-copper cargo trains dock at staggered stops, feeding six full blue ore belts on a tight coal-powered steam grid."
 keywords = ["factorio", "computer-use", "desktop", "single-player"]
 
 [metadata]

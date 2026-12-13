@@ -2,7 +2,7 @@ schema_version = "1.4"
 
 [task]
 name = "olamlabs/build-uranium-enrichment-plant"
-description = "Commission an empty-pad enrichment and dual-fuel plant with visible custom recipes and sustained production across bounded supply and dispatch disruptions."
+description = "Build a compact uranium enrichment and dual-fuel plant on an empty concrete pad using custom in-world recipes, keeping both uranium fuel cells and nuclear fuel flowing through supply and shipping disruptions."
 keywords = ["factorio", "computer-use", "desktop", "single-player"]
 
 [metadata]

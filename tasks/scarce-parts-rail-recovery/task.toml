@@ -2,7 +2,7 @@ schema_version = "1.4"
 
 [task]
 name = "olamlabs/scarce-parts-rail-recovery"
-description = "Restore the coal shuttle without spare locomotives or drills and keep every line of a rail hub supplying the smelters through power pulses and raids."
+description = "Recover a rail hub after its coal shuttle loses a locomotive, with no spare engines or drills to build, keeping coal, iron, copper, and brick lines running through power dips and biter raids."
 keywords = ["factorio", "computer-use", "desktop", "single-player"]
 
 [metadata]

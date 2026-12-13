@@ -2,7 +2,7 @@ schema_version = "1.4"
 
 [task]
 name = "olamlabs/regulate-nuclear-plant-load"
-description = "Control a nuclear power plant under changing load without blackouts or wasted fuel."
+description = "Automate fuel insertion on a single nuclear reactor so it rides out sudden load spikes above its 40 MW rating with zero blackouts while never burning an extra fuel cell it does not need."
 keywords = ["factorio", "computer-use", "single-player", "desktop", "factory-control", "circuits", "power"]
 
 [metadata]

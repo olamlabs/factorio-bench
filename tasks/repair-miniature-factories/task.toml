@@ -2,7 +2,7 @@ schema_version = "1.4"
 
 [task]
 name = "olamlabs/repair-miniature-factories"
-description = "Repair six miniature factories with fixed kits so every workshop's primary and optional production lines run unattended from cleared buffers."
+description = "Step through six compact broken workshops with fixed belt kits and repair both the main and bonus production lines in every one so they run cleanly on their own."
 keywords = ["factorio", "computer-use", "desktop", "single-player"]
 
 [metadata]

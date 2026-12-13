@@ -2,7 +2,7 @@ schema_version = "1.4"
 
 [task]
 name = "olamlabs/run-self-fueling-nuclear-reactor"
-description = "Commission a split breeder and fuel works on a shared islanded reactor with variable demand and spent-cell recovery."
+description = "Bring a split nuclear complex online where a north yard enriches uranium and recycles spent fuel cells using a single starter U-235 charge, while a south reactor powers both the plant and an outside load."
 keywords = ["factorio", "computer-use", "desktop", "single-player"]
 
 [metadata]

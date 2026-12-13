@@ -2,7 +2,7 @@ schema_version = "1.4"
 
 [task]
 name = "olamlabs/restore-nuclear-grid-and-science"
-description = "Restore utility science and keep the district's reactor-fed grid running without brownouts through sealed neighbouring-district load pulses on a finite receiving yard and fuel supply."
+description = "Get a stalled yellow-science block producing again while keeping the district's nuclear power grid from browning out as a neighboring district hits it with huge, unpredictable power spikes."
 keywords = ["factorio", "computer-use", "desktop", "single-player"]
 
 [metadata]

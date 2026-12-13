@@ -2,7 +2,7 @@ schema_version = "1.4"
 
 [task]
 name = "olamlabs/supply-nuclear-causeway-by-rail"
-description = "Run an isolated Factorio steam grid and laser perimeter on finite uranium freight over a single rail crossing."
+description = "Reconnect a missing water pump and automate uranium fuel deliveries across a single signaled rail crossing to keep an isolated workshop and its laser-turret wall powered on a finite fuel stockpile."
 keywords = ["factorio", "computer-use", "desktop", "single-player"]
 
 [metadata]

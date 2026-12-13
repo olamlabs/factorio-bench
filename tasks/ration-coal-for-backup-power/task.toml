@@ -2,7 +2,7 @@ schema_version = "1.4"
 
 [task]
 name = "olamlabs/ration-coal-for-backup-power"
-description = "Choose automatic steam and load-shedding control that preserves critical power, delivers noncritical service, and stays within a finite coal budget."
+description = "Build a combinator power controller for a solar-and-steam base with a tiny fixed coal pile, keeping a critical radar powered at all times, serving a secondary radar bank when possible, and burning as little coal as you can."
 keywords = ["factorio", "computer-use", "single-player", "desktop", "circuit-network", "power-control"]
 
 [metadata]

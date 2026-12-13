@@ -2,7 +2,7 @@ schema_version = "1.4"
 
 [task]
 name = "olamlabs/build-jam-free-sushi-belt-loop"
-description = "Build a lossless twelve-item sushi distribution and return network that bounds circulating inventory and serves independent consumers through outages and recovery."
+description = "Build a shared 12-item sushi belt that feeds twelve separate consumers and recirculates leftovers without ever jamming, flooding, or losing items, even when supplies and consumers randomly cut out and come back online."
 keywords = ["factorio", "computer-use", "desktop", "single-player"]
 
 [metadata]

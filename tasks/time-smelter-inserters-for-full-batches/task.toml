@@ -2,7 +2,7 @@ schema_version = "1.4"
 
 [task]
 name = "olamlabs/time-smelter-inserters-for-full-batches"
-description = "Clock 26 bulk output inserters from the Shift board so a furnace-limited or belt-limited smelter keeps full-hand batches and a compressed belt through changing hand capacity, furnace speed, ore supply and output backpressure."
+description = "Wire a minimal timing circuit for 26 bulk inserters on an iron smelter so every inserter swings full hands and keeps the yellow output belt packed even as speed, ore supply, hand size, and backpressure change."
 keywords = ["factorio", "computer-use", "desktop", "single-player"]
 
 [metadata]

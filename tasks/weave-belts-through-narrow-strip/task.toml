@@ -2,7 +2,7 @@ schema_version = "1.4"
 
 [task]
 name = "olamlabs/weave-belts-through-narrow-strip"
-description = "Weave three independent eastbound fixed-tier belt streams through a one-tile-wide 64-tile strip using as few underground endpoints as possible."
+description = "Weave three separate belts (yellow, red, and blue) down a single 1-tile-wide, 64-tile-long corridor using as few underground belt pieces as possible."
 keywords = ["factorio", "computer-use", "desktop", "single-player"]
 
 [metadata]

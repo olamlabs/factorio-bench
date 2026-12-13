@@ -2,7 +2,7 @@ schema_version = "1.4"
 
 [task]
 name = "olamlabs/chemical-rail-blackstart"
-description = "Restart a rail-fed chemical works whose freight, boilers, oil wells, and bridge defenses depend on the same scarce supplies."
+description = "Reconnect a broken rail bridge and cold-start a stalled chemical plant where both freight trains, the steam boilers, the oil wells, and the bridge defenses all compete for the same scarce supplies."
 keywords = ["factorio", "computer-use", "desktop", "single-player"]
 
 [metadata]

@@ -2,7 +2,7 @@ schema_version = "1.4"
 
 [task]
 name = "olamlabs/island-smelter-siege"
-description = "Keep an island smelter and its defenses supplied through a siege."
+description = "Get a cut-off island smelter and oil refinery back online while under siege, hauling finite ore and coal in over the bridges and sending ammo, repair packs, and flamethrower fuel back out to hold the perimeter."
 keywords = ["factorio", "computer-use", "desktop", "single-player"]
 
 [metadata]

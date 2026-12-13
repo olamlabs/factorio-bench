@@ -2,7 +2,7 @@ schema_version = "1.4"
 
 [task]
 name = "olamlabs/configure-interrupt-train-fleet"
-description = "Discover and commission a six-train, four-product shared interrupt dispatcher that survives reserved-loader outages and a coal-fed fuel-yard black start."
+description = "Explore an unlabeled rail network and configure six trains on one shared interrupt-driven schedule to haul iron, copper, steel, and coal, handling loader outages, refueling, and a cold-start coal yard automatically."
 keywords = ["factorio", "computer-use", "desktop", "single-player"]
 
 [metadata]

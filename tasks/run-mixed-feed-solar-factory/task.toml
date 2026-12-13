@@ -2,7 +2,7 @@ schema_version = "1.4"
 
 [task]
 name = "olamlabs/run-mixed-feed-solar-factory"
-description = "Commission a finite mixed-feed dynamic fabrication plant with shared solar-steam power."
+description = "Finish a broken red sushi belt and wire up a two-assembler solar-and-steam factory that dynamically switches recipes to fulfill exact orders in sequence from a finite supply depot."
 keywords = ["factorio", "computer-use", "single-player", "circuit-network", "power-control"]
 
 [metadata]

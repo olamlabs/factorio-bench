@@ -2,7 +2,7 @@ schema_version = "1.4"
 
 [task]
 name = "olamlabs/build-compact-13-lane-balancer"
-description = "Build a lane-level throughput-unlimited 13-to-13 blue-belt balancer in a notched pad with pillars and water. Use as few splitters as you can."
+description = "Build a full-throughput 13-to-13 blue-belt lane balancer inside an awkward notched concrete pad cut up by water and stone pillars, using as few splitters as possible."
 keywords = ["factorio", "computer-use", "desktop", "single-player"]
 
 [metadata]

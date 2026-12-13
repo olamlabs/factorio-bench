@@ -2,7 +2,7 @@ schema_version = "1.4"
 
 [task]
 name = "olamlabs/build-circuit-factory-from-fixed-kit"
-description = "Build an electronic-circuit factory on a sealed plot from a fixed kit and keep it delivering through rotating supply, sink and power shifts on a shared steam microgrid."
+description = "Build a green-circuit factory inside a cramped 40x40 plot using only a fixed starter kit, and keep it shipping circuits through shifting supply, demand, and steam-power conditions without blacking out the grid."
 keywords = ["factorio", "computer-use", "desktop", "single-player"]
 
 [metadata]

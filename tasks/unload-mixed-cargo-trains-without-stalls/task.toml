@@ -2,7 +2,7 @@ schema_version = "1.4"
 
 [task]
 name = "olamlabs/unload-mixed-cargo-trains-without-stalls"
-description = "Build a compact mixed-cargo wagon unloader that keeps open lanes compressed through sink stalls and limits powered quarantine on backup."
+description = "Build a compact dual-wagon unloader that splits mixed iron and copper ore into four clean, full blue belts per wagon without stalling open lanes when neighboring outputs back up."
 keywords = ["factorio", "computer-use", "desktop", "single-player"]
 
 [metadata]

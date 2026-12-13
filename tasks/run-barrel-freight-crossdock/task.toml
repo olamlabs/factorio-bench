@@ -2,7 +2,7 @@ schema_version = "1.4"
 
 [task]
 name = "olamlabs/run-barrel-freight-crossdock"
-description = "Run a crossing freight network and a closed 240-barrel backhaul with demand-driven backpressure through an unseen shift of closures, surges, bank outages, and patrols."
+description = "Run two intersecting rail lines and a closed 240-barrel fluid loop supplying defensive outposts without train collisions, surviving unexpected station closures, demand surges, outages, and biter patrols."
 keywords = ["factorio", "computer-use", "desktop", "single-player"]
 
 [metadata]

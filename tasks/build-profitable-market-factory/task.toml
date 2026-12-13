@@ -2,7 +2,7 @@ schema_version = "1.4"
 
 [task]
 name = "olamlabs/build-profitable-market-factory"
-description = "Build and wire a small factory on a tight, priced island that sells five goods into a market whose prices and order caps keep shifting, and hand it over to run unattended."
+description = "Build and wire a small factory on a tight island where every extra tile of land and every machine costs money, then sell five goods into a shifting market to finish with the highest profit unattended."
 keywords = ["factorio", "computer-use", "desktop", "single-player"]
 
 [metadata]

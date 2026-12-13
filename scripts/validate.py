@@ -54,7 +54,7 @@ EXPECTED_DST_FILES = frozenset(
 
 RETURN_ASSERT_RE = re.compile(r"^\s*return\s+assert\s*\(", re.MULTILINE)
 README_ROW_RE = re.compile(
-    r"^\|\s*\[`([^`]+)`\]\(tasks/([^/]+)/instruction\.md\)\s*\|\s*([^|]+?)\s*\|\s*(\d+)\s*GB\s*\|\s*(.+?)\s*\|$"
+    r"^\|\s*\[`([^`]+)`\]\((?:https://github\.com/olamlabs/factorio-bench/blob/main/)?tasks/([^/]+)/instruction\.md\)\s*\|\s*([^|]+?)\s*\|\s*(\d+)\s*GB\s*\|\s*(.+?)\s*\|$"
 )
 
 BANNED_IN_VERIFIER_CODE = (

@@ -1,0 +1,178 @@
+# Dataset manifest for olamlabs/factorio-bench
+# Add tasks using: harbor dataset add <org>/<name>
+# Publish using: harbor publish
+
+[dataset]
+name = "olamlabs/factorio-bench"
+version = "1.0.0"
+description = "FactorioBench: 41 single-agent desktop Factorio 2.0 benchmark tasks testing systems thinking, spatial reasoning, computer use, and technical creativity."
+keywords = ["factorio", "computer-use", "desktop", "benchmark", "single-player"]
+[[dataset.authors]]
+name = "Olam Labs"
+email = "founders@olamlabs.ai"
+
+
+[[tasks]]
+name = "olamlabs/add-circuit-line-to-live-factory"
+digest = "sha256:9483fddc03ab0ef576f2fa75fa108fa4023ff093199aa9b28cb2b06b47fc6b1d"
+
+[[tasks]]
+name = "olamlabs/automate-multi-product-order-fulfillment"
+digest = "sha256:18632097d73c5c565cac8f1ded55b2b36f5a5ea16a2736a5f526f8bba8f7ab79"
+
+[[tasks]]
+name = "olamlabs/automate-solar-order-mall"
+digest = "sha256:2cc3faac303bcb55b3184b5079f20b3048449cc667a31a1b8d976a78cedee33e"
+
+[[tasks]]
+name = "olamlabs/balance-oil-refinery-cracking"
+digest = "sha256:2c117be216aded8fcb3f75929a3d4258cb1a4b326bddd0a37ec06e3bd7244bee"
+
+[[tasks]]
+name = "olamlabs/build-circuit-factory-from-fixed-kit"
+digest = "sha256:735921e8024938fdd592d4c45f5ccfafc4e432ea7a2886b234195d4bd0f92521"
+
+[[tasks]]
+name = "olamlabs/build-compact-13-lane-balancer"
+digest = "sha256:e5a88e795f0db11b4d673e5031be49e17b357ddc911728d0f800c4c7f82414bf"
+
+[[tasks]]
+name = "olamlabs/build-jam-free-sushi-belt-loop"
+digest = "sha256:5314d8556d33bc649aeecf646d6dc8152a37f353fd1b3df14e51e59b4219a15c"
+
+[[tasks]]
+name = "olamlabs/build-profitable-market-factory"
+digest = "sha256:b681540a20145c65bb445acf3f59392863e26a03a817af225d4181b180642678"
+
+[[tasks]]
+name = "olamlabs/build-uranium-enrichment-plant"
+digest = "sha256:e6d9e2d978151971be4adeded85c81d9cba04fd787b790e7bce56519183aaf88"
+
+[[tasks]]
+name = "olamlabs/chemical-rail-blackstart"
+digest = "sha256:754ee58ec3d5d3ff6c5c3be2ba759cf35b634aefa701de7dba5a58b9c458ec94"
+
+[[tasks]]
+name = "olamlabs/configure-interrupt-train-fleet"
+digest = "sha256:858c2827f52af28d3a63be1d5e8aaf8bfe7a255b58d6a06da968fb03be34491a"
+
+[[tasks]]
+name = "olamlabs/coupled-power-crisis-defense"
+digest = "sha256:765d50f21aa7b959fc882ad111cb72e66dea4c9193f53985df4610adf217eefc"
+
+[[tasks]]
+name = "olamlabs/cut-over-mines-with-one-train"
+digest = "sha256:82282c0754bb5f4e5cc178d5544ed8043247a5627772acf9d843f6424de777f5"
+
+[[tasks]]
+name = "olamlabs/display-rolling-stream-statistics"
+digest = "sha256:8bfe97c2f7814b53fde4012e8ac4086e36301ccc09515e486365d89e7f023ceb"
+
+[[tasks]]
+name = "olamlabs/expand-live-chemical-science-plant"
+digest = "sha256:60e7847ce15068095079634e02db3d0648a1c047fe733b011cd6de0287a4f4c3"
+
+[[tasks]]
+name = "olamlabs/finish-ore-transload-rail-yard"
+digest = "sha256:986b1846108ca156b8947d6e2f053f5256d65c44d6a2e95cd93c5f4acf8ae30a"
+
+[[tasks]]
+name = "olamlabs/island-smelter-siege"
+digest = "sha256:fb11055d41a3084dac306bbf0bddecbdffffd1eb6be51933b046dc57ca5cdd7d"
+
+[[tasks]]
+name = "olamlabs/keep-rocket-silo-supplied-as-mines-dry"
+digest = "sha256:f61314d44b42a9cf2782449295cbdca976afc1314c47e7485430cce5189736f7"
+
+[[tasks]]
+name = "olamlabs/microgrid-mall-under-siege"
+digest = "sha256:048738e9fef8e18c7ce917c1ee2baab0120909dde1e7883ffb1ec869dbbe6305"
+
+[[tasks]]
+name = "olamlabs/multi-front-fortress-defense"
+digest = "sha256:5751393005ae67adce805fabe1e4540d2c93528487f6aff533fdec78606e9914"
+
+[[tasks]]
+name = "olamlabs/oil-field-fortress-defense"
+digest = "sha256:f5f34628e109b7960b67fba212012afd852fe6d7cee419c111d25b7ba2c00748"
+
+[[tasks]]
+name = "olamlabs/pollution-rationed-smelting"
+digest = "sha256:e4b0a73aec7dbfad64f5f4584a7c84b152c3dd7969b7629b0230ae5e3426e59f"
+
+[[tasks]]
+name = "olamlabs/quarry-fortress-under-siege"
+digest = "sha256:4f86fe218c56a7bc24e8a31806f53e39869c49028120c7c53bc331dc2c82c559"
+
+[[tasks]]
+name = "olamlabs/ration-coal-for-backup-power"
+digest = "sha256:d6b30b02cbc925fa94ba0630dc24199fcee2bf1c0139a5db9855982df5290a09"
+
+[[tasks]]
+name = "olamlabs/regulate-nuclear-plant-load"
+digest = "sha256:01ea2bf525058108d71d264f4a94ba103c66700b15d3d0c3cdffb4765adb5b7b"
+
+[[tasks]]
+name = "olamlabs/repair-coupled-logistics-puzzles"
+digest = "sha256:1f4e2035df744dd5c57086f25337945b5aec6fcf094d0d009fcf106c09b48ab0"
+
+[[tasks]]
+name = "olamlabs/repair-miniature-factories"
+digest = "sha256:9f1cff0481dff60f77fd8730b4f7e357a470e265d1efb22de54adfbdfc136734"
+
+[[tasks]]
+name = "olamlabs/repair-science-factory-through-blackouts"
+digest = "sha256:356b7d90f8129e21e697c8cef0d81dc51403d67b9bcb8fdd8e7c99c535a8dbe7"
+
+[[tasks]]
+name = "olamlabs/restore-nuclear-grid-and-science"
+digest = "sha256:d7e0ce8ce35f099d393e673f2ee5fdca171f932ee37fea0ebc6e048bc08fa11b"
+
+[[tasks]]
+name = "olamlabs/rocket-launch-under-siege"
+digest = "sha256:c13553a3fc15cfc1a498b7b3b490f6402d73a6c8829c199e8cecce79c171a16a"
+
+[[tasks]]
+name = "olamlabs/run-barrel-freight-crossdock"
+digest = "sha256:ceb871e33aa394c8e71810b81843b045311d68ebf5b6a6eee58e69afe1647458"
+
+[[tasks]]
+name = "olamlabs/run-mixed-feed-solar-factory"
+digest = "sha256:d39a03723c3a1da8efac76a78094982bc80aef9c7c680e34e4ebeacc72c81ab7"
+
+[[tasks]]
+name = "olamlabs/run-self-fueling-nuclear-reactor"
+digest = "sha256:a980534c58246dd779573016d404ea384bbaaef0fea2d7a70c1f2dd7f00f9cbd"
+
+[[tasks]]
+name = "olamlabs/scarce-parts-rail-recovery"
+digest = "sha256:805df2ef99792f2d58adf5c149060389fa074d3f9c242eee57f759be7ff5bfb7"
+
+[[tasks]]
+name = "olamlabs/supply-nuclear-causeway-by-rail"
+digest = "sha256:321e3c72fbf4135ecd0dc318f8f23d432ea3b1366cb0cafd7138cf35072809b2"
+
+[[tasks]]
+name = "olamlabs/sustain-refinery-under-fading-solar"
+digest = "sha256:10ba94ae623070dcaefe0b020e5658874911c9ba034a3cd33fb5cc4c82ff1270"
+
+[[tasks]]
+name = "olamlabs/time-smelter-inserters-for-full-batches"
+digest = "sha256:df2a2e30f3436d8fbfaf406585c864eaf06a30010c34caad444f4a5b425bd789"
+
+[[tasks]]
+name = "olamlabs/unload-mixed-cargo-trains-without-stalls"
+digest = "sha256:fbb92ec0567833a923135a86ff5fe599ec5ca70b263c50c9f14d54724ec1f51f"
+
+[[tasks]]
+name = "olamlabs/wave-defense"
+digest = "sha256:07a9ddff18defc6ce94fb8c34a5b0b43b851e60bf25b5db587de4027b87b5e72"
+
+[[tasks]]
+name = "olamlabs/weave-belts-through-narrow-strip"
+digest = "sha256:2a9d8e5b4c473b971aecf91cac2dc662273919899dceb588ee37d9d8e3e8a10c"
+
+[[tasks]]
+name = "olamlabs/wire-fault-alarm-load-shedding"
+digest = "sha256:97689e7b8d1a7ff330e89b0b1204fb835b8cda210638d03c399c4290413a1860"
+

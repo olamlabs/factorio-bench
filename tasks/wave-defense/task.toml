@@ -2,7 +2,7 @@ schema_version = "1.4"
 
 [task]
 name = "olamlabs/wave-defense"
-description = "Win Factorio's Wave Defense scenario by defending your rocket silo against escalating nightly biter waves, using team bounty upgrades as needed, and launching a rocket."
+description = "Play and win Factorio's built-in Wave Defense scenario in one live run, holding off escalating nightly biter waves, spending bounty points on upgrades, and launching a rocket before Day 20 ends."
 keywords = ["factorio", "computer-use", "desktop", "single-player"]
 
 [metadata]

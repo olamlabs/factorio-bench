@@ -2,7 +2,7 @@ schema_version = "1.4"
 
 [task]
 name = "olamlabs/repair-coupled-logistics-puzzles"
-description = "Repair four coupled logistics boards from one shared finite kit chest: an eight-way interchange, a six-item sushi sorter, a circuit lane and a cut-set balancer."
+description = "Fix four broken belt puzzles on one factory floor—an 8-way interchange, a 6-item sushi sorter, a circuit lane, and a balancer—all pulling belts, undergrounds, and splitters from a single shared limited chest."
 keywords = ["factorio", "computer-use", "desktop", "single-player", "logistics", "sushi-sorting", "lane-repair", "cut-set-balancer"]
 
 [metadata]

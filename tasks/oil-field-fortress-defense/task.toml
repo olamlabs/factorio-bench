@@ -2,7 +2,7 @@ schema_version = "1.4"
 
 [task]
 name = "olamlabs/oil-field-fortress-defense"
-description = "Protect the western oil wells and pipeline, feed the wall flamethrowers, and scale oil processing to supply steam power and plastic without interrupting science or the fixed evening steel shift."
+description = "Defend exposed western oil wells and pipelines from biter raids, keep wall flamethrowers fueled, and expand oil processing for steam power and plastic without disrupting science or the evening steel shift."
 keywords = ["factorio", "computer-use", "desktop", "single-player"]
 
 [metadata]

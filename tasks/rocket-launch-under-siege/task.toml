@@ -2,7 +2,7 @@ schema_version = "1.4"
 
 [task]
 name = "olamlabs/rocket-launch-under-siege"
-description = "Keep rocket dispatch producing rocket parts and rocket fuel through repeated unattended raids while keeping the silo standing."
+description = "Keep a rocket factory steadily producing rocket parts and rocket fuel while protecting the silo from repeated unattended biter raids coming from nearby nests."
 keywords = ["factorio", "computer-use", "desktop", "single-player"]
 
 [metadata]

@@ -2,7 +2,7 @@ schema_version = "1.4"
 
 [task]
 name = "olamlabs/coupled-power-crisis-defense"
-description = "Keep the science works, ore mill, and dusk-to-first-light steel depot running unattended through a coupled power shortage and pollution-driven biter pressure."
+description = "Pull a struggling factory out of a cascading power crisis while biters attack from the east, keeping red and green science, the ore mill, and an evening-shift steel depot running unattended."
 keywords = ["factorio", "computer-use", "desktop", "single-player"]
 
 [metadata]

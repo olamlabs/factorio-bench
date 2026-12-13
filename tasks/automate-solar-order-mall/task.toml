@@ -2,7 +2,7 @@ schema_version = "1.4"
 
 [task]
 name = "olamlabs/automate-solar-order-mall"
-description = "Control a two-stage three-assembler mall on a tight solar microgrid with reusable FIFO order slots, exact dispatch, bounded intermediate reserves, load shedding and automatic outage recovery."
+description = "Wire a small solar-powered three-assembler mall to switch recipes automatically and fill incoming orders one by one without overproducing, while shedding load and recovering cleanly when power dips."
 keywords = ["factorio", "computer-use", "desktop", "single-player", "circuit-network", "inventory-control"]
 
 [metadata]

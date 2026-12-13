@@ -2,7 +2,7 @@ schema_version = "1.4"
 
 [task]
 name = "olamlabs/automate-multi-product-order-fulfillment"
-description = "Commission an immutable logistics plant: dependency-aware multi-product FIFO orders, dynamic recipe control, and native alarms under overlapping faults."
+description = "Wire up a prebuilt three-assembler factory and a four-panel alarm board so it automatically switches recipes to fill incoming multi-product orders in order, even when power and supply faults hit at once."
 keywords = ["factorio", "computer-use", "desktop", "single-player"]
 
 [metadata]

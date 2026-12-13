@@ -2,7 +2,7 @@ schema_version = "1.4"
 
 [task]
 name = "olamlabs/microgrid-mall-under-siege"
-description = "Run a FIFO mall and robot-maintained wall on a finite solar and accumulator microgrid."
+description = "Run an order-driven mall and a robot-repaired defensive wall off the same tiny solar-and-accumulator microgrid, keeping orders shipping even when biter attacks drain power as repair bots recharge."
 keywords = ["factorio", "computer-use", "desktop", "control", "dynamic-queue", "recipe-switching"]
 
 [metadata]

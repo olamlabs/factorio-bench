@@ -2,7 +2,7 @@ schema_version = "1.4"
 
 [task]
 name = "olamlabs/multi-front-fortress-defense"
-description = "Coordinate repair-pack distribution, bot coverage, and wall defenses across the south and east fronts through simultaneous raids while sustaining science and evening steel."
+description = "Fix failing defenses and repair-pack logistics across both the south and east walls of a fortress facing simultaneous biter raids, without interrupting science production or the evening steel shift."
 keywords = ["factorio", "computer-use", "desktop", "single-player"]
 
 [metadata]

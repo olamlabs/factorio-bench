@@ -2,7 +2,7 @@ schema_version = "1.4"
 
 [task]
 name = "olamlabs/keep-rocket-silo-supplied-as-mines-dry"
-description = "Keep a rocket works supplied when finite starter seams go dry and concurrent freight and power demands strain a shared causeway."
+description = "Transition a rocket-producing factory off its nearly dry local mines and onto three double-ended trains sharing a single two-way causeway, keeping ore and coal flowing to both the factory and a separate rail-yard steam grid."
 keywords = ["factorio", "computer-use", "desktop", "single-player"]
 
 [metadata]

@@ -2,7 +2,7 @@ schema_version = "1.4"
 
 [task]
 name = "olamlabs/cut-over-mines-with-one-train"
-description = "Use one freight engine to sustain a split smelter and provision both mines across staggered rail handoffs."
+description = "Run a split iron smelter and keep two iron mines supplied with only a single locomotive and no spares, smoothly cutting over from a dying mine to a new reserve without mixing ore and maintenance cargo."
 keywords = ["factorio", "computer-use", "desktop", "single-player"]
 
 [metadata]

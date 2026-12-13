@@ -2,7 +2,7 @@ schema_version = "1.4"
 
 [task]
 name = "olamlabs/sustain-refinery-under-fading-solar"
-description = "Keep Lower Lease supplying chemical science and oil through three days of tightening solar supply."
+description = "Get an oil and chemical-science refinery running unattended across three consecutive day-night cycles as tanker pickups drain tanks and worsening cloud cover steadily cuts solar power."
 keywords = ["factorio", "computer-use", "desktop", "single-player"]
 
 [metadata]
