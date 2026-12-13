@@ -38,6 +38,7 @@ Headline mean binary **`pass@1` (`avg@2`)** across all 41 tasks (standard Harbor
 
 | Model | Effort | pass@1 (avg@2) | ± SE |
 | --- | --- | ---: | ---: |
+| **GPT-6.3 Astra** | max | **79.3%** | ± 3.2% |
 | **GPT-6.2 Astra** | max | **58.5%** | ± 3.9% |
 | **Claude Fable 5.2** | high | **45.1%** | ± 3.7% |
 | **Gemini 4 Neon** | xhigh | **36.6%** | ± 3.9% |
