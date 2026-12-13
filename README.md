@@ -2,6 +2,8 @@
 
 <p>
   <a href="https://olamlabs.ai/research/factorio-bench"><strong>Research Post</strong></a> ·
+  <a href="https://hub.harborframework.com/datasets/olamlabs/factorio-bench"><strong>Harbor Hub</strong></a> ·
+  <a href="https://huggingface.co/datasets/olamlabs/factorio-bench"><strong>Hugging Face</strong></a> ·
   <a href="#leaderboard">Leaderboard</a> ·
   <a href="#running-factoriobench">Quickstart</a> ·
   <a href="https://github.com/olamlabs/factorio-bench/blob/main/multi-agent/README.md">Multi-Agent Teams</a> ·
@@ -10,6 +12,8 @@
 </p>
 
 [![Tasks](https://img.shields.io/badge/tasks-41-000000?style=flat-square)](#task-catalog-41-tasks)
+[![Harbor Hub](https://img.shields.io/badge/Harbor%20Hub-olamlabs%2Ffactorio--bench-000000?style=flat-square)](https://hub.harborframework.com/datasets/olamlabs/factorio-bench)
+[![Hugging Face](https://img.shields.io/badge/Hugging%20Face-olamlabs%2Ffactorio--bench-000000?style=flat-square)](https://huggingface.co/datasets/olamlabs/factorio-bench)
 [![Format](https://img.shields.io/badge/format-Harbor%201.4-000000?style=flat-square)](https://github.com/harbor-framework/harbor)
 [![Factorio](https://img.shields.io/badge/Factorio-2.0.77-000000?style=flat-square)](#1-build-the-factorio-2077-base-image-one-time-setup)
 [![License](https://img.shields.io/badge/license-Apache--2.0-000000?style=flat-square)](https://github.com/olamlabs/factorio-bench/blob/main/LICENSE)
@@ -120,6 +124,11 @@ Install Harbor (`uv tool install harbor`, or `uv tool install 'harbor[modal]'` f
 ```bash
 # Run directly from Harbor Hub (after building factorio-world:2.0.77 above)
 harbor run -d olamlabs/factorio-bench \
+  -a claude-code -m anthropic/claude-fable-5-2 --ak reasoning_effort=high \
+  -k 2 --n-concurrent 4
+
+# Or run directly from Hugging Face
+harbor run --repo https://huggingface.co/datasets/olamlabs/factorio-bench \
   -a claude-code -m anthropic/claude-fable-5-2 --ak reasoning_effort=high \
   -k 2 --n-concurrent 4
 
