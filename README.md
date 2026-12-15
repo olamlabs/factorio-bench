@@ -53,9 +53,9 @@ Headline mean binary **`pass@1` (`avg@2`)** across all 41 tasks (standard Harbor
 | **MiniMax M4** | high | **4.9%** | ± 1.7% |
 | **Claude Haiku 5.5** | high | **2.4%** | ± 1.2% |
 | **Qwen4-Max** | high | **2.4%** | ± 1.2% |
+| **DeepSeek v4.1 Flash (1214)** | high | **2.4%** | ± 1.2% |
 | **GPT-6 Luna** | — | **0.0%** | — |
 | **GLM-5.4** | — | **0.0%** | — |
-| **DeepSeek v4.1 Flash** | — | **0.0%** | — |
 | **Inkling-2-Small** | — | **0.0%** | — |
 | **Kimi K3.1 Pro** | — | **0.0%** | — |
 
