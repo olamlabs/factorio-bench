@@ -30,7 +30,7 @@ To succeed at these scenarios, agents have to combine many skills at once. This 
 - On [`build-profitable-market-factory`](https://github.com/olamlabs/factorio-bench/blob/main/tasks/build-profitable-market-factory/instruction.md), **GPT-6.2 Astra** built a 146,860-configuration `uint64` bitmask floorplanner to optimize machinery placement on a rent-priced island with shifting buyer prices, plus a GUI click-compiler to automate logic-gate placement.
 - On [`ration-coal-for-backup-power`](https://github.com/olamlabs/factorio-bench/blob/main/tasks/ration-coal-for-backup-power/instruction.md), **GPT-6.2 Astra** read the NeurIPS Factorio Learning Environment paper and Factorio's own game files, then compiled 12 `g++ -O3` C++ simulators to sweep steam-grid controller configurations before deploying in-game.
 
-FactorioBench uses standard Harbor format for its tasks. We intentionally designed it so that agents run inside standard Linux containers using normal first-party agent harnesses (such as Codex, Claude Code, and Antigravity CLI)—with no custom game APIs, no modified harnesses, and no task-specific tools. Agents interact with the Factorio GUI using native Linux commands (`xdotool`, `scrot`), and any abstractions they want, they are free to build themselves on top.
+FactorioBench uses standard Harbor format for its tasks. We intentionally designed it so that agents run inside standard Linux containers using normal first-party agent harnesses (such as Codex, Claude Code, Antigravity CLI, and Kimi Code)—with no custom game APIs, no modified harnesses, and no task-specific tools. Agents interact with the Factorio GUI using native Linux commands (`xdotool`, `scrot`), and any abstractions they want, they are free to build themselves on top.
 
 Agents are given *full internet access*, just as engineers have in the real world, so they can look up documentation or papers, write scripts, download libraries, build simulators to verify their designs, and more.
 
@@ -51,13 +51,13 @@ Headline mean binary **`pass@1` (`avg@2`)** across all 41 tasks (standard Harbor
 | **Gemini 4 Hydrogen** | xhigh | **18.5%** | ± 2.1% |
 | **Claude Sonnet 5.5** | high | **7.3%** | ± 2.4% |
 | **MiniMax M4** | high | **4.9%** | ± 1.7% |
+| **Kimi K3.1 Pro** | max | **4.9%** | ± 1.7% |
 | **Claude Haiku 5.5** | high | **2.4%** | ± 1.2% |
 | **Qwen4-Max** | high | **2.4%** | ± 1.2% |
 | **DeepSeek v4.1 Flash (1214)** | high | **2.4%** | ± 1.2% |
 | **GPT-6 Luna** | — | **0.0%** | — |
 | **GLM-5.4** | — | **0.0%** | — |
 | **Inkling-2-Small** | — | **0.0%** | — |
-| **Kimi K3.1 Pro** | — | **0.0%** | — |
 
 ## Task Design & Verification
 
