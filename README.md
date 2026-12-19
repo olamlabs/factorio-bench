@@ -48,6 +48,7 @@ Headline mean binary **`pass@1` (`avg@2`)** across all 41 tasks (standard Harbor
 | **Gemini 4 Neon** | xhigh | **36.6%** | ± 3.9% |
 | **GPT-6.2 Sol** | xhigh | **33.8%** | ± 2.4% |
 | **Claude Opus 5.5** | high | **25.6%** | ± 3.2% |
+| **Gemini Helium** | xhigh | **24.4%** | ± 3.4% |
 | **Gemini 4 Hydrogen** | xhigh | **18.5%** | ± 2.1% |
 | **Claude Sonnet 5.5** | high | **7.3%** | ± 2.4% |
 | **MiniMax M4** | high | **4.9%** | ± 1.7% |
