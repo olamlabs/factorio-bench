@@ -44,7 +44,9 @@ Headline mean binary **`pass@1` (`avg@2`)** across all 41 tasks (standard Harbor
 | --- | --- | ---: | ---: |
 | **GPT-6.3 Astra** | max | **79.3%** | ± 3.2% |
 | **GPT-6.2 Astra** | max | **58.5%** | ± 3.9% |
+| **Claude Opus 5.6** | xhigh | **54.9%** | ± 3.7% |
 | **Claude Fable 5.2** | high | **45.1%** | ± 3.7% |
+| **Claude Sonnet 5.6** | xhigh | **41.5%** | ± 3.0% |
 | **Gemini 4 Neon** | xhigh | **36.6%** | ± 3.9% |
 | **GPT-6.2 Sol** | xhigh | **33.8%** | ± 2.4% |
 | **Claude Opus 5.5** | high | **25.6%** | ± 3.2% |
